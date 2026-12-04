@@ -103,6 +103,6 @@ runway; aerodrome competence is required of both pilots.
 ## License
 
 © 2026 EUROCONTROL. Made for the 2026 EUROCONTROL Cyber CTF. Licensed under Creative
-Commons Attribution 4.0 (CC BY 4.0, full text in `LICENSE`): you may use, adapt and share
+Commons Attribution 4.0 (CC BY 4.0, full text in `LICENSE`, credit line in `NOTICE`): you may use, adapt and share
 it, including commercially, as long as you credit EUROCONTROL and the 2026 EUROCONTROL
 Cyber CTF.

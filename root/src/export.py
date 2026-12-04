@@ -10,7 +10,8 @@ Writes dist/trans-american-209-<N>-players.zip (or dist/trans-american-209-sourc
 
     trans-american-209/
       README.md     from export/README.md
-      LICENSE       CC BY 4.0, (c) 2026 EUROCONTROL
+      LICENSE       CC BY 4.0 legal text
+      NOTICE        (c) 2026 EUROCONTROL, attribution
       play/         briefing slides, runbook (PDF), and unless --source-only the cards,
                     stations, cheatsheet and answer key for the head count
       source/       run.sh and the pipeline, data, deck.json, card art (JPEG)
@@ -188,7 +189,8 @@ def main():
     runbook_pdf(os.path.join(play, "runbook.pdf"), work)
     clean_built(src)
     readme(pkg, players, full, a.source_only)
-    shutil.copy2(os.path.join(ROOT, "..", "LICENSE"), pkg)     # CC BY 4.0, EUROCONTROL
+    for f in ("LICENSE", "NOTICE"):                            # CC BY 4.0, (c) EUROCONTROL
+        shutil.copy2(os.path.join(ROOT, "..", f), pkg)
 
     zpath = os.path.join(a.out, f"{NAME}-source.zip" if a.source_only else f"{NAME}-{players}-players.zip")
     step(f"zip {os.path.relpath(zpath, ROOT)}")

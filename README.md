@@ -82,4 +82,5 @@ is required of both pilots.
 
 © 2026 EUROCONTROL. Made for the 2026 EUROCONTROL Cyber CTF. Licensed under
 [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0): you may use, adapt and share it,
-including commercially, as long as you credit EUROCONTROL and the 2026 EUROCONTROL Cyber CTF.
+including commercially, as long as you credit EUROCONTROL and the 2026 EUROCONTROL Cyber CTF
+(see [NOTICE](NOTICE)).
