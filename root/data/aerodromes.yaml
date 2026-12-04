@@ -1,0 +1,240 @@
+# INPUT — aerodromes and runways (before tightening; build/deck.json holds what is printed).
+#
+# Weather is FIXED TO THE AERODROME: one METAR per aerodrome, shared by all its
+# runways. Crosswind and tailwind components are DERIVED per runway in src/model.py
+# from the wind vector against each runway heading, so a single wind produces very
+# different components across a multi-runway field. That is the point.
+#
+# EVERY AERODROME HAS AT LEAST TWO RUNWAYS. Pilot aerodrome competence names an
+# AERODROME, not a runway, so a single-runway field turns that competence into a
+# direct pointer at one answer. Two to four runways keeps it a hint.
+#
+# AERODROME-WIDE: rffs, elev_ft, aerodrome_cat, hot_penalty_m, and all weather
+# PER RUNWAY:     lda_m, width_m, max_code, min_code, cap, max_cat, steep
+#
+# aerodrome_cat starts at A everywhere; src/tighten.py promotes fields to B or C and
+# assigns the matching crew competence as it drives the deck to a unique solution.
+# This file is the input BEFORE tightening: tighten.py and polish.py (and one-off review fixes) write
+# their changes to build/deck.json, so LDAs, surfaces, codes etc. here differ from
+# what is printed. build/deck.json is the source of truth for the printed game.
+# min_code is the wake-separation floor: the aircraft code letter must be at least this.
+
+aerodromes:
+
+# ---------- 4 runways (KFOG, KMGD), then 3 (KOTT) ----------
+- id: KFOG
+  name: "Lake Fogbottom International"
+  elev_ft: 20
+  rffs: 10
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KFOG 231250Z 09006KT 0300 R09L/0350 FG VV001 08/08 Q1012"
+  wind_dir: 90
+  wind_kt: 6
+  surface: WET
+  temp: COOL
+  req_cap: 3                  # CAT II. The fog hub: wind is irrelevant, capability is all
+  runways:
+  - {id: R01, desig: "09L", hdg: 90,  lda_m: 3600, width_m: 60, max_code: F, cap: 4, max_cat: D, steep: false, min_code: C}
+  - {id: R02, desig: "09R", hdg: 90,  lda_m: 3200, width_m: 45, max_code: E, cap: 4, max_cat: D, steep: false, min_code: C}
+  - {id: R03, desig: "04",  hdg: 40,  lda_m: 2800, width_m: 45, max_code: E, cap: 3, max_cat: D, steep: false, min_code: B}
+  - {id: R04, desig: "14",  hdg: 140, lda_m: 2400, width_m: 45, max_code: D, cap: 3, max_cat: C, steep: false, min_code: A}
+
+- id: KMGD
+  name: "Macho Grande International"
+  elev_ft: 1150
+  rffs: 9
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KMGD 231250Z 36030KT 4000 -RA BKN012 12/09 Q1008"
+  wind_dir: 360
+  wind_kt: 30
+  surface: WET
+  temp: STD
+  req_cap: 1                  # one 30 kt wind, four headings: 26, 19, 10 and 28 kt of it
+  runways:
+  - {id: R05, desig: "30", hdg: 300, lda_m: 3050, width_m: 45, max_code: E, cap: 3, max_cat: D, steep: false, min_code: C}
+  - {id: R06, desig: "04", hdg: 40,  lda_m: 1850, width_m: 45, max_code: C, cap: 2, max_cat: C, steep: false, min_code: A}
+  - {id: R07, desig: "34", hdg: 340, lda_m: 2600, width_m: 45, max_code: D, cap: 2, max_cat: D, steep: false, min_code: A}
+  - {id: R08, desig: "07", hdg: 70,  lda_m: 2250, width_m: 45, max_code: E, cap: 2, max_cat: D, steep: false, min_code: A}
+
+- id: KOTT
+  name: "Otto's Field"
+  elev_ft: 240
+  rffs: 4                     # length under 24 m only: the light-aircraft aerodrome
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KOTT 231250Z 20022KT CAVOK 20/06 Q1017"
+  wind_dir: 200
+  wind_kt: 22
+  surface: DRY
+  temp: STD
+  req_cap: 0
+  runways:
+  - {id: R09, desig: "28", hdg: 280, lda_m: 2600, width_m: 45, max_code: B, cap: 0, max_cat: B, steep: false, min_code: A}
+  - {id: R10, desig: "31", hdg: 310, lda_m: 1500, width_m: 30, max_code: C, cap: 0, max_cat: B, steep: false, min_code: A}
+  - {id: R11, desig: "20", hdg: 200, lda_m: 1300, width_m: 30, max_code: B, cap: 1, max_cat: B, steep: false, min_code: A}
+
+# ---------- 3 runways (KOVR), then 2 ----------
+- id: KOVR
+  name: "Oveur International"
+  elev_ft: 80
+  rffs: 10
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KOVR 231250Z 30022KT 3500 BR BKN008 16/14 Q1013"
+  wind_dir: 300
+  wind_kt: 22
+  surface: DRY
+  temp: STD
+  req_cap: 1
+  runways:
+  - {id: R13, desig: "27L", hdg: 270, lda_m: 3400, width_m: 60, max_code: F, cap: 4, max_cat: D, steep: false, min_code: C}
+  - {id: R14, desig: "27R", hdg: 270, lda_m: 2900, width_m: 45, max_code: E, cap: 3, max_cat: D, steep: false, min_code: C}
+  - {id: R15, desig: "18",  hdg: 180, lda_m: 2000, width_m: 45, max_code: C, cap: 2, max_cat: C, steep: false, min_code: A}
+
+- id: KHAM
+  name: "Hamm Field"
+  elev_ft: 300
+  rffs: 6                     # THE RFFS TRAP: long wide runways, small fire station
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KHAM 231250Z 36020KT 6000 -RA BKN008 18/16 Q1015"
+  wind_dir: 360
+  wind_kt: 20
+  surface: WET
+  temp: STD
+  req_cap: 1
+  runways:
+  - {id: R16, desig: "25", hdg: 250, lda_m: 3200, width_m: 45, max_code: E, cap: 2, max_cat: D, steep: false, min_code: A}
+  - {id: R17, desig: "30", hdg: 300, lda_m: 2200, width_m: 45, max_code: D, cap: 1, max_cat: C, steep: false, min_code: A}
+
+- id: KDIK
+  name: "Dickinson Municipal"
+  elev_ft: 90
+  rffs: 5
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KDIK 231250Z 01020KT 9999 FEW040 19/08 Q1014"
+  wind_dir: 10
+  wind_kt: 20
+  surface: DRY
+  temp: STD
+  req_cap: 0
+  runways:
+  - {id: R18, desig: "31", hdg: 310, lda_m: 1500, width_m: 30, max_code: C, cap: 0, max_cat: B, steep: false, min_code: A}
+  - {id: R12, desig: "26", hdg: 260, lda_m: 1900, width_m: 45, max_code: C, cap: 1, max_cat: C, steep: false, min_code: A}
+
+- id: KSHK
+  name: "Shanker Regional"
+  elev_ft: 120
+  rffs: 7
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KSHK 231250Z 31021KT 0500 R22/0450 +DZ BKN001 12/12 Q1004"
+  wind_dir: 310
+  wind_kt: 21
+  surface: WET
+  temp: STD
+  req_cap: 3                  # CAT II and short: the seed tension in its purest form
+  runways:
+  - {id: R19, desig: "22", hdg: 220, lda_m: 1700, width_m: 45, max_code: C, cap: 3, max_cat: C, steep: false, min_code: A}
+  - {id: R20, desig: "27", hdg: 270, lda_m: 1900, width_m: 45, max_code: C, cap: 3, max_cat: C, steep: false, min_code: A}
+
+
+- id: KMHM
+  name: "Mile High Municipal"
+  elev_ft: 7550
+  rffs: 7
+  aerodrome_cat: A
+  hot_penalty_m: 900          # HOT AND HIGH: every LDA here is 900 m shorter than it reads
+  metar: "METAR KMHM 231250Z 24026KT 4000 HZ BKN130 32/M02 Q1016"
+  wind_dir: 240
+  wind_kt: 26
+  surface: DRY
+  temp: HOT
+  req_cap: 1
+  runways:
+  - {id: R22, desig: "26", hdg: 260, lda_m: 3000, width_m: 45, max_code: D, cap: 1, max_cat: D, steep: false, min_code: A}
+  - {id: R23, desig: "17", hdg: 170, lda_m: 2200, width_m: 45, max_code: C, cap: 1, max_cat: C, steep: false, min_code: A}
+
+- id: KJNY
+  name: "Johnny's Landing"
+  elev_ft: 3200
+  rffs: 3
+  aerodrome_cat: A
+  hot_penalty_m: 200
+  metar: "METAR KJNY 231250Z 12017KT CAVOK 31/04 Q1012"
+  wind_dir: 120
+  wind_kt: 17
+  surface: DRY
+  temp: HOT
+  req_cap: 0
+  runways:
+  - {id: R21, desig: "22", hdg: 220, lda_m: 1200, width_m: 30, max_code: B, cap: 0, max_cat: B, steep: false, min_code: A}
+  - {id: R24, desig: "11", hdg: 110, lda_m: 1100, width_m: 30, max_code: B, cap: 1, max_cat: B, steep: false, min_code: A}
+
+# ---------- 2 runways (continued) ----------
+- id: KRUM
+  name: "Rumack Regional"
+  elev_ft: 640
+  rffs: 6
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KRUM 231250Z 03020KT 2500 -SN BKN008 M02/M04 Q1021"
+  wind_dir: 30
+  wind_kt: 20
+  surface: CONTAM            # snow: +40% landing distance AND a reduced crosswind limit
+  temp: COOL
+  req_cap: 1
+  runways:
+  - {id: R25, desig: "05", hdg: 50, lda_m: 2700, width_m: 45, max_code: D, cap: 2, max_cat: D, steep: false, min_code: A}
+  - {id: R26, desig: "09", hdg: 90, lda_m: 2200, width_m: 45, max_code: C, cap: 2, max_cat: C, steep: false, min_code: A}
+
+- id: KKRM
+  name: "Kramer County"
+  elev_ft: 850
+  rffs: 7
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KKRM 231250Z 12018KT 1200 R22/1400 RA BR BKN003 14/13 Q1010"
+  wind_dir: 120
+  wind_kt: 18
+  surface: WET
+  temp: STD
+  req_cap: 2
+  runways:
+  - {id: R27, desig: "22", hdg: 220, lda_m: 2400, width_m: 45, max_code: D, cap: 2, max_cat: C, steep: false, min_code: A}
+  - {id: R28, desig: "16", hdg: 160, lda_m: 2000, width_m: 45, max_code: C, cap: 2, max_cat: C, steep: false, min_code: A}
+
+- id: KSTR
+  name: "Striker Field"
+  elev_ft: 2100
+  rffs: 8
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KSTR 231250Z 01018KT 3000 BR BKN010 12/10 Q1018"   # CH-V4-03: mist, not rain, on a DRY runway
+  wind_dir: 10
+  wind_kt: 18
+  surface: DRY
+  temp: STD
+  req_cap: 1
+  runways:
+  - {id: R29, desig: "15", hdg: 150, lda_m: 2100, width_m: 45, max_code: D, cap: 1, max_cat: C, steep: true,  min_code: A}
+  - {id: R30, desig: "07", hdg: 70,  lda_m: 2400, width_m: 45, max_code: D, cap: 1, max_cat: C, steep: false, min_code: A}
+
+- id: KBST
+  name: "Basta Bay"
+  elev_ft: 15
+  rffs: 5                     # length under 28 m: regional jets and smaller
+  aerodrome_cat: A
+  hot_penalty_m: 0
+  metar: "METAR KBST 231250Z 11024KT 4000 BR BKN012 15/12 Q1009"
+  wind_dir: 110
+  wind_kt: 24
+  surface: DRY
+  temp: STD
+  req_cap: 1
+  runways:
+  - {id: R31, desig: "16", hdg: 160, lda_m: 2500, width_m: 45, max_code: D, cap: 2, max_cat: D, steep: false, min_code: A}
+  - {id: R32, desig: "22", hdg: 220, lda_m: 1800, width_m: 45, max_code: C, cap: 2, max_cat: C, steep: false, min_code: A}

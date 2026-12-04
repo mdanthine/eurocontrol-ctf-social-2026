@@ -1,0 +1,3749 @@
+{
+ "solution": [
+  {
+   "aircraft": "AC01",
+   "runway": "R01",
+   "aerodrome": "KFOG",
+   "captain": "CP06",
+   "first_officer": "FO01"
+  },
+  {
+   "aircraft": "AC02",
+   "runway": "R05",
+   "aerodrome": "KMGD",
+   "captain": "CP05",
+   "first_officer": "FO08"
+  },
+  {
+   "aircraft": "AC03",
+   "runway": "R02",
+   "aerodrome": "KFOG",
+   "captain": "CP03",
+   "first_officer": "FO02"
+  },
+  {
+   "aircraft": "AC04",
+   "runway": "R13",
+   "aerodrome": "KOVR",
+   "captain": "CP04",
+   "first_officer": "FO09"
+  },
+  {
+   "aircraft": "AC05",
+   "runway": "R03",
+   "aerodrome": "KFOG",
+   "captain": "CP02",
+   "first_officer": "FO03"
+  },
+  {
+   "aircraft": "AC06",
+   "runway": "R14",
+   "aerodrome": "KOVR",
+   "captain": "CP01",
+   "first_officer": "FO06"
+  },
+  {
+   "aircraft": "AC07",
+   "runway": "R04",
+   "aerodrome": "KFOG",
+   "captain": "CP12",
+   "first_officer": "FO05"
+  },
+  {
+   "aircraft": "AC08",
+   "runway": "R07",
+   "aerodrome": "KMGD",
+   "captain": "CP11",
+   "first_officer": "FO15"
+  },
+  {
+   "aircraft": "AC09",
+   "runway": "R30",
+   "aerodrome": "KSTR",
+   "captain": "CP09",
+   "first_officer": "FO04"
+  },
+  {
+   "aircraft": "AC10",
+   "runway": "R27",
+   "aerodrome": "KKRM",
+   "captain": "CP13",
+   "first_officer": "FO13"
+  },
+  {
+   "aircraft": "AC11",
+   "runway": "R08",
+   "aerodrome": "KMGD",
+   "captain": "CP15",
+   "first_officer": "FO11"
+  },
+  {
+   "aircraft": "AC12",
+   "runway": "R15",
+   "aerodrome": "KOVR",
+   "captain": "CP08",
+   "first_officer": "FO12"
+  },
+  {
+   "aircraft": "AC13",
+   "runway": "R16",
+   "aerodrome": "KHAM",
+   "captain": "CP14",
+   "first_officer": "FO17"
+  },
+  {
+   "aircraft": "AC14",
+   "runway": "R20",
+   "aerodrome": "KSHK",
+   "captain": "CP10",
+   "first_officer": "FO14"
+  },
+  {
+   "aircraft": "AC15",
+   "runway": "R06",
+   "aerodrome": "KMGD",
+   "captain": "CP07",
+   "first_officer": "FO07"
+  },
+  {
+   "aircraft": "AC16",
+   "runway": "R19",
+   "aerodrome": "KSHK",
+   "captain": "CP16",
+   "first_officer": "FO16"
+  },
+  {
+   "aircraft": "AC17",
+   "runway": "R29",
+   "aerodrome": "KSTR",
+   "captain": "CP17",
+   "first_officer": "FO10"
+  },
+  {
+   "aircraft": "AC18",
+   "runway": "R17",
+   "aerodrome": "KHAM",
+   "captain": "CP19",
+   "first_officer": "FO18"
+  },
+  {
+   "aircraft": "AC19",
+   "runway": "R28",
+   "aerodrome": "KKRM",
+   "captain": "CP18",
+   "first_officer": "FO19"
+  },
+  {
+   "aircraft": "AC20",
+   "runway": "R26",
+   "aerodrome": "KRUM",
+   "captain": "CP20",
+   "first_officer": "FO23"
+  },
+  {
+   "aircraft": "AC21",
+   "runway": "R32",
+   "aerodrome": "KBST",
+   "captain": "CP21",
+   "first_officer": "FO20"
+  },
+  {
+   "aircraft": "AC22",
+   "runway": "R12",
+   "aerodrome": "KDIK",
+   "captain": "CP22",
+   "first_officer": "FO24"
+  },
+  {
+   "aircraft": "AC23",
+   "runway": "R23",
+   "aerodrome": "KMHM",
+   "captain": "CP23",
+   "first_officer": "FO21"
+  },
+  {
+   "aircraft": "AC24",
+   "runway": "R10",
+   "aerodrome": "KOTT",
+   "captain": "CP24",
+   "first_officer": "FO22"
+  },
+  {
+   "aircraft": "AC25",
+   "runway": "R18",
+   "aerodrome": "KDIK",
+   "captain": "CP27",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC26",
+   "runway": "R21",
+   "aerodrome": "KJNY",
+   "captain": "CP26",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC27",
+   "runway": "R11",
+   "aerodrome": "KOTT",
+   "captain": "CP25",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC28",
+   "runway": "R09",
+   "aerodrome": "KOTT",
+   "captain": "CP32",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC29",
+   "runway": "R31",
+   "aerodrome": "KBST",
+   "captain": "CP31",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC30",
+   "runway": "R24",
+   "aerodrome": "KJNY",
+   "captain": "CP28",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC31",
+   "runway": "R25",
+   "aerodrome": "KRUM",
+   "captain": "CP29",
+   "first_officer": null
+  },
+  {
+   "aircraft": "AC32",
+   "runway": "R22",
+   "aerodrome": "KMHM",
+   "captain": "CP30",
+   "first_officer": null
+  }
+ ],
+ "aircraft": [
+  {
+   "id": "AC01",
+   "type": "Airbus A380-800",
+   "code": "F",
+   "rffs": 10,
+   "cat": "C",
+   "span_m": 79.75,
+   "length_m": 72.72,
+   "vat_kt": 138,
+   "ldr": {
+    "DRY": 1980,
+    "WET": 2280,
+    "CONTAM": 2780
+   },
+   "xw": [
+    32,
+    31,
+    22
+   ],
+   "tw_max": 10,
+   "cap": 4,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "A380",
+   "card_no": "A17"
+  },
+  {
+   "id": "AC02",
+   "type": "Boeing 777-300ER",
+   "code": "E",
+   "rffs": 9,
+   "cat": "D",
+   "span_m": 64.8,
+   "length_m": 73.86,
+   "vat_kt": 149,
+   "ldr": {
+    "DRY": 2180,
+    "WET": 2510,
+    "CONTAM": 3060
+   },
+   "xw": [
+    38,
+    33,
+    22
+   ],
+   "tw_max": 15,
+   "cap": 4,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "B777",
+   "card_no": "A26"
+  },
+  {
+   "id": "AC03",
+   "type": "Boeing 747-400F",
+   "code": "E",
+   "rffs": 9,
+   "cat": "D",
+   "span_m": 64.44,
+   "length_m": 70.66,
+   "vat_kt": 152,
+   "ldr": {
+    "DRY": 2280,
+    "WET": 2630,
+    "CONTAM": 3200
+   },
+   "xw": [
+    36,
+    31,
+    19
+   ],
+   "tw_max": 10,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "B747",
+   "card_no": "A19"
+  },
+  {
+   "id": "AC04",
+   "type": "Airbus A330-300",
+   "code": "E",
+   "rffs": 9,
+   "cat": "C",
+   "span_m": 60.3,
+   "length_m": 63.69,
+   "vat_kt": 140,
+   "ldr": {
+    "DRY": 2080,
+    "WET": 2400,
+    "CONTAM": 2920
+   },
+   "xw": [
+    36,
+    31,
+    19
+   ],
+   "tw_max": 10,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "A330",
+   "card_no": "A32"
+  },
+  {
+   "id": "AC05",
+   "type": "Boeing 787-9",
+   "code": "E",
+   "rffs": 9,
+   "cat": "D",
+   "span_m": 60.12,
+   "length_m": 62.81,
+   "vat_kt": 145,
+   "ldr": {
+    "DRY": 1880,
+    "WET": 2170,
+    "CONTAM": 2640
+   },
+   "xw": [
+    36,
+    31,
+    19
+   ],
+   "tw_max": 15,
+   "cap": 4,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "B787",
+   "card_no": "A30"
+  },
+  {
+   "id": "AC06",
+   "type": "Airbus A350-900",
+   "code": "E",
+   "rffs": 9,
+   "cat": "C",
+   "span_m": 64.75,
+   "length_m": 66.8,
+   "vat_kt": 140,
+   "ldr": {
+    "DRY": 1780,
+    "WET": 2050,
+    "CONTAM": 2500
+   },
+   "xw": [
+    38,
+    33,
+    22
+   ],
+   "tw_max": 15,
+   "cap": 4,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "A350",
+   "card_no": "A21"
+  },
+  {
+   "id": "AC07",
+   "type": "Boeing 767-300ER",
+   "code": "D",
+   "rffs": 8,
+   "cat": "C",
+   "span_m": 47.57,
+   "length_m": 54.94,
+   "vat_kt": 140,
+   "ldr": {
+    "DRY": 1880,
+    "WET": 2170,
+    "CONTAM": 2640
+   },
+   "xw": [
+    36,
+    31,
+    19
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "B757/B767",
+   "card_no": "A01"
+  },
+  {
+   "id": "AC08",
+   "type": "Boeing 757-200",
+   "code": "D",
+   "rffs": 7,
+   "cat": "C",
+   "span_m": 38.05,
+   "length_m": 47.32,
+   "vat_kt": 135,
+   "ldr": {
+    "DRY": 1520,
+    "WET": 1750,
+    "CONTAM": 2130
+   },
+   "xw": [
+    36,
+    31,
+    19
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": true,
+   "group": "B757/B767",
+   "card_no": "A05"
+  },
+  {
+   "id": "AC09",
+   "type": "Airbus A310-300",
+   "code": "D",
+   "rffs": 8,
+   "cat": "C",
+   "span_m": 43.9,
+   "length_m": 46.66,
+   "vat_kt": 135,
+   "ldr": {
+    "DRY": 1760,
+    "WET": 2030,
+    "CONTAM": 2470
+   },
+   "xw": [
+    33,
+    25,
+    17
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "A300/A310",
+   "card_no": "A11"
+  },
+  {
+   "id": "AC10",
+   "type": "Airbus A321neo",
+   "code": "C",
+   "rffs": 7,
+   "cat": "C",
+   "span_m": 35.8,
+   "length_m": 44.51,
+   "vat_kt": 138,
+   "ldr": {
+    "DRY": 1760,
+    "WET": 2030,
+    "CONTAM": 2470
+   },
+   "xw": [
+    36,
+    31,
+    17
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "A321",
+   "card_no": "A08"
+  },
+  {
+   "id": "AC11",
+   "type": "Boeing 737-900ER",
+   "code": "C",
+   "rffs": 7,
+   "cat": "D",
+   "span_m": 35.79,
+   "length_m": 42.11,
+   "vat_kt": 146,
+   "ldr": {
+    "DRY": 1850,
+    "WET": 2130,
+    "CONTAM": 2590
+   },
+   "xw": [
+    36,
+    31,
+    17
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "B737-900",
+   "card_no": "A15"
+  },
+  {
+   "id": "AC12",
+   "type": "Boeing 737-800",
+   "code": "C",
+   "rffs": 7,
+   "cat": "C",
+   "span_m": 35.79,
+   "length_m": 39.47,
+   "vat_kt": 138,
+   "ldr": {
+    "DRY": 1670,
+    "WET": 1930,
+    "CONTAM": 2340
+   },
+   "xw": [
+    36,
+    31,
+    17
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "B737NG",
+   "card_no": "A18"
+  },
+  {
+   "id": "AC13",
+   "type": "Airbus A320-200",
+   "code": "C",
+   "rffs": 6,
+   "cat": "C",
+   "span_m": 35.8,
+   "length_m": 37.57,
+   "vat_kt": 138,
+   "ldr": {
+    "DRY": 1580,
+    "WET": 1820,
+    "CONTAM": 2220
+   },
+   "xw": [
+    36,
+    31,
+    23
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": true,
+   "group": "A320",
+   "card_no": "A23"
+  },
+  {
+   "id": "AC14",
+   "type": "Airbus A319",
+   "code": "C",
+   "rffs": 6,
+   "cat": "C",
+   "span_m": 35.8,
+   "length_m": 33.84,
+   "vat_kt": 133,
+   "ldr": {
+    "DRY": 1400,
+    "WET": 1610,
+    "CONTAM": 1960
+   },
+   "xw": [
+    36,
+    31,
+    23
+   ],
+   "tw_max": 15,
+   "cap": 4,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "A320",
+   "card_no": "A29"
+  },
+  {
+   "id": "AC15",
+   "type": "Boeing 737-700",
+   "code": "C",
+   "rffs": 6,
+   "cat": "C",
+   "span_m": 35.79,
+   "length_m": 33.63,
+   "vat_kt": 133,
+   "ldr": {
+    "DRY": 1490,
+    "WET": 1720,
+    "CONTAM": 2090
+   },
+   "xw": [
+    36,
+    31,
+    23
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": false,
+   "sp": false,
+   "min_fuel": true,
+   "group": "B737NG",
+   "card_no": "A16"
+  },
+  {
+   "id": "AC16",
+   "type": "Embraer E190",
+   "code": "C",
+   "rffs": 6,
+   "cat": "C",
+   "span_m": 28.72,
+   "length_m": 36.24,
+   "vat_kt": 130,
+   "ldr": {
+    "DRY": 1370,
+    "WET": 1580,
+    "CONTAM": 1920
+   },
+   "xw": [
+    33,
+    25,
+    21
+   ],
+   "tw_max": 10,
+   "cap": 3,
+   "steep": true,
+   "sp": false,
+   "min_fuel": false,
+   "group": "E-JET",
+   "card_no": "A13"
+  },
+  {
+   "id": "AC17",
+   "type": "Embraer E195-E2",
+   "code": "C",
+   "rffs": 7,
+   "cat": "C",
+   "span_m": 35.1,
+   "length_m": 41.5,
+   "vat_kt": 132,
+   "ldr": {
+    "DRY": 1460,
+    "WET": 1680,
+    "CONTAM": 2050
+   },
+   "xw": [
+    33,
+    25,
+    17
+   ],
+   "tw_max": 15,
+   "cap": 3,
+   "steep": true,
+   "sp": false,
+   "min_fuel": false,
+   "group": "E-JET-E2",
+   "card_no": "A14"
+  },
+  {
+   "id": "AC18",
+   "type": "Bombardier CRJ900",
+   "code": "C",
+   "rffs": 6,
+   "cat": "C",
+   "span_m": 24.85,
+   "length_m": 36.4,
+   "vat_kt": 136,
+   "ldr": {
+    "DRY": 1550,
+    "WET": 1790,
+    "CONTAM": 2170
+   },
+   "xw": [
+    33,
+    25,
+    21
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "CRJ900",
+   "card_no": "A28"
+  },
+  {
+   "id": "AC19",
+   "type": "Bombardier CRJ200",
+   "code": "B",
+   "rffs": 5,
+   "cat": "C",
+   "span_m": 21.21,
+   "length_m": 26.77,
+   "vat_kt": 137,
+   "ldr": {
+    "DRY": 1280,
+    "WET": 1480,
+    "CONTAM": 1800
+   },
+   "xw": [
+    30,
+    20,
+    13
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "CRJ200",
+   "card_no": "A02"
+  },
+  {
+   "id": "AC20",
+   "type": "Avro RJ85",
+   "code": "C",
+   "rffs": 6,
+   "cat": "B",
+   "span_m": 26.34,
+   "length_m": 28.6,
+   "vat_kt": 112,
+   "ldr": {
+    "DRY": 1190,
+    "WET": 1370,
+    "CONTAM": 1670
+   },
+   "xw": [
+    33,
+    25,
+    21
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": true,
+   "sp": false,
+   "min_fuel": false,
+   "group": "BAE146",
+   "card_no": "A25"
+  },
+  {
+   "id": "AC21",
+   "type": "ATR 72-600",
+   "code": "C",
+   "rffs": 5,
+   "cat": "B",
+   "span_m": 27.05,
+   "length_m": 27.17,
+   "vat_kt": 113,
+   "ldr": {
+    "DRY": 1010,
+    "WET": 1170,
+    "CONTAM": 1420
+   },
+   "xw": [
+    33,
+    25,
+    12
+   ],
+   "tw_max": 15,
+   "cap": 2,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "ATR72",
+   "card_no": "A07"
+  },
+  {
+   "id": "AC22",
+   "type": "ATR 42-600",
+   "code": "C",
+   "rffs": 4,
+   "cat": "B",
+   "span_m": 24.57,
+   "length_m": 22.67,
+   "vat_kt": 103,
+   "ldr": {
+    "DRY": 920,
+    "WET": 1060,
+    "CONTAM": 1290
+   },
+   "xw": [
+    33,
+    25,
+    12
+   ],
+   "tw_max": 15,
+   "cap": 2,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "ATR42",
+   "card_no": "A20"
+  },
+  {
+   "id": "AC23",
+   "type": "De Havilland Dash 8-Q400",
+   "code": "C",
+   "rffs": 6,
+   "cat": "B",
+   "span_m": 28.42,
+   "length_m": 32.84,
+   "vat_kt": 118,
+   "ldr": {
+    "DRY": 1100,
+    "WET": 1270,
+    "CONTAM": 1540
+   },
+   "xw": [
+    33,
+    25,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": true,
+   "sp": false,
+   "min_fuel": false,
+   "group": "DHC8",
+   "card_no": "A09"
+  },
+  {
+   "id": "AC24",
+   "type": "Saab 340B",
+   "code": "B",
+   "rffs": 4,
+   "cat": "B",
+   "span_m": 21.44,
+   "length_m": 19.73,
+   "vat_kt": 98,
+   "ldr": {
+    "DRY": 830,
+    "WET": 960,
+    "CONTAM": 1170
+   },
+   "xw": [
+    28,
+    20,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": false,
+   "min_fuel": false,
+   "group": "SF340",
+   "card_no": "A10"
+  },
+  {
+   "id": "AC25",
+   "type": "Pilatus PC-12 NGX",
+   "code": "B",
+   "rffs": 3,
+   "cat": "A",
+   "span_m": 16.28,
+   "length_m": 14.4,
+   "vat_kt": 85,
+   "ldr": {
+    "DRY": 680,
+    "WET": 790,
+    "CONTAM": 960
+   },
+   "xw": [
+    20,
+    17,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "PC12",
+   "card_no": "A22"
+  },
+  {
+   "id": "AC26",
+   "type": "Cessna 208B Caravan",
+   "code": "B",
+   "rffs": 3,
+   "cat": "A",
+   "span_m": 15.87,
+   "length_m": 12.67,
+   "vat_kt": 80,
+   "ldr": {
+    "DRY": 500,
+    "WET": 580,
+    "CONTAM": 700
+   },
+   "xw": [
+    20,
+    17,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "C208",
+   "card_no": "A24"
+  },
+  {
+   "id": "AC27",
+   "type": "Beechcraft King Air 350i",
+   "code": "B",
+   "rffs": 3,
+   "cat": "B",
+   "span_m": 17.65,
+   "length_m": 14.22,
+   "vat_kt": 103,
+   "ldr": {
+    "DRY": 950,
+    "WET": 1100,
+    "CONTAM": 1330
+   },
+   "xw": [
+    22,
+    18,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "BE300",
+   "card_no": "A06"
+  },
+  {
+   "id": "AC28",
+   "type": "Cessna Citation CJ4",
+   "code": "B",
+   "rffs": 3,
+   "cat": "B",
+   "span_m": 15.49,
+   "length_m": 16.26,
+   "vat_kt": 108,
+   "ldr": {
+    "DRY": 1130,
+    "WET": 1300,
+    "CONTAM": 1590
+   },
+   "xw": [
+    27,
+    20,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "C525",
+   "card_no": "A27"
+  },
+  {
+   "id": "AC29",
+   "type": "Daher TBM 960",
+   "code": "A",
+   "rffs": 2,
+   "cat": "A",
+   "span_m": 12.82,
+   "length_m": 10.74,
+   "vat_kt": 85,
+   "ldr": {
+    "DRY": 770,
+    "WET": 890,
+    "CONTAM": 1080
+   },
+   "xw": [
+    20,
+    17,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": true,
+   "group": "TBM",
+   "card_no": "A12"
+  },
+  {
+   "id": "AC30",
+   "type": "Cirrus Vision Jet SF50",
+   "code": "A",
+   "rffs": 2,
+   "cat": "A",
+   "span_m": 11.68,
+   "length_m": 9.42,
+   "vat_kt": 85,
+   "ldr": {
+    "DRY": 860,
+    "WET": 990,
+    "CONTAM": 1210
+   },
+   "xw": [
+    18,
+    15,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "SF50",
+   "card_no": "A31"
+  },
+  {
+   "id": "AC31",
+   "type": "Piper M600 SLS",
+   "code": "A",
+   "rffs": 2,
+   "cat": "A",
+   "span_m": 13.11,
+   "length_m": 9.09,
+   "vat_kt": 82,
+   "ldr": {
+    "DRY": 590,
+    "WET": 680,
+    "CONTAM": 830
+   },
+   "xw": [
+    19,
+    17,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "PA46",
+   "card_no": "A03"
+  },
+  {
+   "id": "AC32",
+   "type": "Cessna Citation M2",
+   "code": "A",
+   "rffs": 3,
+   "cat": "B",
+   "span_m": 14.36,
+   "length_m": 12.98,
+   "vat_kt": 105,
+   "ldr": {
+    "DRY": 1040,
+    "WET": 1200,
+    "CONTAM": 1460
+   },
+   "xw": [
+    22,
+    18,
+    12
+   ],
+   "tw_max": 10,
+   "cap": 2,
+   "steep": false,
+   "sp": true,
+   "min_fuel": false,
+   "group": "C525",
+   "card_no": "A04"
+  }
+ ],
+ "runways": [
+  {
+   "id": "R01",
+   "desig": "09L",
+   "hdg": 90,
+   "lda_m": 3800,
+   "width_m": 60,
+   "max_code": "F",
+   "min_code": "C",
+   "cap": 4,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KFOG",
+   "ad_name": "Lake Fogbottom International",
+   "elev_ft": 20,
+   "rffs": 10,
+   "aerodrome_cat": "A",
+   "metar": "METAR KFOG 231250Z 09006KT 0300 R09L/0350 FG VV001 08/08 Q1012",
+   "wind_dir": 90,
+   "wind_kt": 6,
+   "surface": "WET",
+   "temp": "COOL",
+   "req_cap": 3,
+   "xw": 0,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R02",
+   "desig": "09R",
+   "hdg": 90,
+   "lda_m": 3400,
+   "width_m": 45,
+   "max_code": "E",
+   "min_code": "C",
+   "cap": 4,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KFOG",
+   "ad_name": "Lake Fogbottom International",
+   "elev_ft": 20,
+   "rffs": 10,
+   "aerodrome_cat": "A",
+   "metar": "METAR KFOG 231250Z 09006KT 0300 R09L/0350 FG VV001 08/08 Q1012",
+   "wind_dir": 90,
+   "wind_kt": 6,
+   "surface": "WET",
+   "temp": "COOL",
+   "req_cap": 3,
+   "xw": 0,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R03",
+   "desig": "04",
+   "hdg": 40,
+   "lda_m": 2450,
+   "width_m": 45,
+   "max_code": "E",
+   "min_code": "B",
+   "cap": 3,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KFOG",
+   "ad_name": "Lake Fogbottom International",
+   "elev_ft": 20,
+   "rffs": 10,
+   "aerodrome_cat": "A",
+   "metar": "METAR KFOG 231250Z 09006KT 0300 R09L/0350 FG VV001 08/08 Q1012",
+   "wind_dir": 90,
+   "wind_kt": 6,
+   "surface": "WET",
+   "temp": "COOL",
+   "req_cap": 3,
+   "xw": 5,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R04",
+   "desig": "14",
+   "hdg": 140,
+   "lda_m": 2500,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "A",
+   "cap": 3,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KFOG",
+   "ad_name": "Lake Fogbottom International",
+   "elev_ft": 20,
+   "rffs": 10,
+   "aerodrome_cat": "A",
+   "metar": "METAR KFOG 231250Z 09006KT 0300 R09L/0350 FG VV001 08/08 Q1012",
+   "wind_dir": 90,
+   "wind_kt": 6,
+   "surface": "WET",
+   "temp": "COOL",
+   "req_cap": 3,
+   "xw": 5,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R05",
+   "desig": "30",
+   "hdg": 300,
+   "lda_m": 2570,
+   "width_m": 45,
+   "max_code": "E",
+   "min_code": "C",
+   "cap": 3,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KMGD",
+   "ad_name": "Macho Grande International",
+   "elev_ft": 1150,
+   "rffs": 9,
+   "aerodrome_cat": "B",
+   "metar": "METAR KMGD 231250Z 36030KT 4000 -RA BKN012 12/09 Q1008",
+   "wind_dir": 360,
+   "wind_kt": 30,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 26,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R06",
+   "desig": "04",
+   "hdg": 40,
+   "lda_m": 1750,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "C",
+   "cap": 2,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KMGD",
+   "ad_name": "Macho Grande International",
+   "elev_ft": 1150,
+   "rffs": 9,
+   "aerodrome_cat": "B",
+   "metar": "METAR KMGD 231250Z 36030KT 4000 -RA BKN012 12/09 Q1008",
+   "wind_dir": 360,
+   "wind_kt": 30,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 19,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R07",
+   "desig": "34",
+   "hdg": 340,
+   "lda_m": 2620,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "B",
+   "cap": 2,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KMGD",
+   "ad_name": "Macho Grande International",
+   "elev_ft": 1150,
+   "rffs": 9,
+   "aerodrome_cat": "B",
+   "metar": "METAR KMGD 231250Z 36030KT 4000 -RA BKN012 12/09 Q1008",
+   "wind_dir": 360,
+   "wind_kt": 30,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 10,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R08",
+   "desig": "07",
+   "hdg": 70,
+   "lda_m": 2270,
+   "width_m": 45,
+   "max_code": "E",
+   "min_code": "A",
+   "cap": 2,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KMGD",
+   "ad_name": "Macho Grande International",
+   "elev_ft": 1150,
+   "rffs": 9,
+   "aerodrome_cat": "B",
+   "metar": "METAR KMGD 231250Z 36030KT 4000 -RA BKN012 12/09 Q1008",
+   "wind_dir": 360,
+   "wind_kt": 30,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 28,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R09",
+   "desig": "28",
+   "hdg": 280,
+   "lda_m": 2800,
+   "width_m": 45,
+   "max_code": "B",
+   "min_code": "B",
+   "cap": 0,
+   "max_cat": "B",
+   "steep": false,
+   "ad_id": "KOTT",
+   "ad_name": "Otto's Field",
+   "elev_ft": 240,
+   "rffs": 4,
+   "aerodrome_cat": "B",
+   "metar": "METAR KOTT 231250Z 20022KT CAVOK 20/06 Q1017",
+   "wind_dir": 200,
+   "wind_kt": 22,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 0,
+   "xw": 22,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R10",
+   "desig": "31",
+   "hdg": 310,
+   "lda_m": 1070,
+   "width_m": 30,
+   "max_code": "C",
+   "min_code": "B",
+   "cap": 0,
+   "max_cat": "B",
+   "steep": false,
+   "ad_id": "KOTT",
+   "ad_name": "Otto's Field",
+   "elev_ft": 240,
+   "rffs": 4,
+   "aerodrome_cat": "B",
+   "metar": "METAR KOTT 231250Z 20022KT CAVOK 20/06 Q1017",
+   "wind_dir": 200,
+   "wind_kt": 22,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 0,
+   "xw": 21,
+   "tw": 8,
+   "tw_pen_m": 200,
+   "hot_m": 0
+  },
+  {
+   "id": "R11",
+   "desig": "20",
+   "hdg": 200,
+   "lda_m": 1040,
+   "width_m": 30,
+   "max_code": "B",
+   "min_code": "B",
+   "cap": 0,
+   "max_cat": "B",
+   "steep": false,
+   "ad_id": "KOTT",
+   "ad_name": "Otto's Field",
+   "elev_ft": 240,
+   "rffs": 4,
+   "aerodrome_cat": "B",
+   "metar": "METAR KOTT 231250Z 20022KT CAVOK 20/06 Q1017",
+   "wind_dir": 200,
+   "wind_kt": 22,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 0,
+   "xw": 0,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R13",
+   "desig": "27L",
+   "hdg": 270,
+   "lda_m": 2130,
+   "width_m": 60,
+   "max_code": "F",
+   "min_code": "C",
+   "cap": 4,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KOVR",
+   "ad_name": "Oveur International",
+   "elev_ft": 80,
+   "rffs": 9,
+   "aerodrome_cat": "A",
+   "metar": "METAR KOVR 231250Z 30022KT 3500 BR BKN008 16/14 Q1013",
+   "wind_dir": 300,
+   "wind_kt": 22,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 11,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R14",
+   "desig": "27R",
+   "hdg": 270,
+   "lda_m": 1980,
+   "width_m": 45,
+   "max_code": "E",
+   "min_code": "C",
+   "cap": 3,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KOVR",
+   "ad_name": "Oveur International",
+   "elev_ft": 80,
+   "rffs": 9,
+   "aerodrome_cat": "A",
+   "metar": "METAR KOVR 231250Z 30022KT 3500 BR BKN008 16/14 Q1013",
+   "wind_dir": 300,
+   "wind_kt": 22,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 11,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R15",
+   "desig": "18",
+   "hdg": 180,
+   "lda_m": 2010,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "A",
+   "cap": 2,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KOVR",
+   "ad_name": "Oveur International",
+   "elev_ft": 80,
+   "rffs": 9,
+   "aerodrome_cat": "A",
+   "metar": "METAR KOVR 231250Z 30022KT 3500 BR BKN008 16/14 Q1013",
+   "wind_dir": 300,
+   "wind_kt": 22,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 19,
+   "tw": 11,
+   "tw_pen_m": 300,
+   "hot_m": 0
+  },
+  {
+   "id": "R16",
+   "desig": "25",
+   "hdg": 250,
+   "lda_m": 3400,
+   "width_m": 45,
+   "max_code": "E",
+   "min_code": "C",
+   "cap": 2,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KHAM",
+   "ad_name": "Hamm Field",
+   "elev_ft": 300,
+   "rffs": 6,
+   "aerodrome_cat": "A",
+   "metar": "METAR KHAM 231250Z 36020KT 6000 -RA BKN008 18/16 Q1015",
+   "wind_dir": 360,
+   "wind_kt": 20,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 19,
+   "tw": 7,
+   "tw_pen_m": 200,
+   "hot_m": 0
+  },
+  {
+   "id": "R17",
+   "desig": "30",
+   "hdg": 300,
+   "lda_m": 2270,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "C",
+   "cap": 1,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KHAM",
+   "ad_name": "Hamm Field",
+   "elev_ft": 300,
+   "rffs": 6,
+   "aerodrome_cat": "A",
+   "metar": "METAR KHAM 231250Z 36020KT 6000 -RA BKN008 18/16 Q1015",
+   "wind_dir": 360,
+   "wind_kt": 20,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 17,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R18",
+   "desig": "31",
+   "hdg": 310,
+   "lda_m": 1510,
+   "width_m": 30,
+   "max_code": "C",
+   "min_code": "B",
+   "cap": 0,
+   "max_cat": "B",
+   "steep": false,
+   "ad_id": "KDIK",
+   "ad_name": "Dickinson Municipal",
+   "elev_ft": 90,
+   "rffs": 5,
+   "aerodrome_cat": "A",
+   "metar": "METAR KDIK 231250Z 01020KT 9999 FEW040 19/08 Q1014",
+   "wind_dir": 10,
+   "wind_kt": 20,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 0,
+   "xw": 17,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R12",
+   "desig": "26",
+   "hdg": 260,
+   "lda_m": 1160,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "C",
+   "cap": 1,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KDIK",
+   "ad_name": "Dickinson Municipal",
+   "elev_ft": 90,
+   "rffs": 5,
+   "aerodrome_cat": "A",
+   "metar": "METAR KDIK 231250Z 01020KT 9999 FEW040 19/08 Q1014",
+   "wind_dir": 10,
+   "wind_kt": 20,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 0,
+   "xw": 19,
+   "tw": 7,
+   "tw_pen_m": 200,
+   "hot_m": 0
+  },
+  {
+   "id": "R19",
+   "desig": "22",
+   "hdg": 220,
+   "lda_m": 1700,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "A",
+   "cap": 3,
+   "max_cat": "C",
+   "steep": true,
+   "ad_id": "KSHK",
+   "ad_name": "Shanker Regional",
+   "elev_ft": 120,
+   "rffs": 7,
+   "aerodrome_cat": "B",
+   "metar": "METAR KSHK 231250Z 31021KT 0500 R22/0450 +DZ BKN001 12/12 Q1004",
+   "wind_dir": 310,
+   "wind_kt": 21,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 3,
+   "xw": 21,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R20",
+   "desig": "27",
+   "hdg": 270,
+   "lda_m": 1870,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "A",
+   "cap": 3,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KSHK",
+   "ad_name": "Shanker Regional",
+   "elev_ft": 120,
+   "rffs": 7,
+   "aerodrome_cat": "B",
+   "metar": "METAR KSHK 231250Z 31021KT 0500 R22/0450 +DZ BKN001 12/12 Q1004",
+   "wind_dir": 310,
+   "wind_kt": 21,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 3,
+   "xw": 13,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R22",
+   "desig": "26",
+   "hdg": 260,
+   "lda_m": 3070,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "A",
+   "cap": 1,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KMHM",
+   "ad_name": "Mile High Municipal",
+   "elev_ft": 7550,
+   "rffs": 7,
+   "aerodrome_cat": "A",
+   "metar": "METAR KMHM 231250Z 24026KT 4000 HZ BKN130 32/M02 Q1016",
+   "wind_dir": 240,
+   "wind_kt": 26,
+   "surface": "DRY",
+   "temp": "HOT",
+   "req_cap": 1,
+   "xw": 9,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 900
+  },
+  {
+   "id": "R23",
+   "desig": "17",
+   "hdg": 170,
+   "lda_m": 2040,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "C",
+   "cap": 1,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KMHM",
+   "ad_name": "Mile High Municipal",
+   "elev_ft": 7550,
+   "rffs": 7,
+   "aerodrome_cat": "A",
+   "metar": "METAR KMHM 231250Z 24026KT 4000 HZ BKN130 32/M02 Q1016",
+   "wind_dir": 240,
+   "wind_kt": 26,
+   "surface": "DRY",
+   "temp": "HOT",
+   "req_cap": 1,
+   "xw": 24,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 900
+  },
+  {
+   "id": "R21",
+   "desig": "22",
+   "hdg": 220,
+   "lda_m": 1200,
+   "width_m": 30,
+   "max_code": "B",
+   "min_code": "A",
+   "cap": 0,
+   "max_cat": "B",
+   "steep": false,
+   "ad_id": "KJNY",
+   "ad_name": "Johnny's Landing",
+   "elev_ft": 3200,
+   "rffs": 3,
+   "aerodrome_cat": "B",
+   "metar": "METAR KJNY 231250Z 12017KT CAVOK 31/04 Q1012",
+   "wind_dir": 120,
+   "wind_kt": 17,
+   "surface": "DRY",
+   "temp": "HOT",
+   "req_cap": 0,
+   "xw": 17,
+   "tw": 3,
+   "tw_pen_m": 100,
+   "hot_m": 200
+  },
+  {
+   "id": "R24",
+   "desig": "11",
+   "hdg": 110,
+   "lda_m": 1110,
+   "width_m": 30,
+   "max_code": "A",
+   "min_code": "A",
+   "cap": 0,
+   "max_cat": "B",
+   "steep": false,
+   "ad_id": "KJNY",
+   "ad_name": "Johnny's Landing",
+   "elev_ft": 3200,
+   "rffs": 3,
+   "aerodrome_cat": "B",
+   "metar": "METAR KJNY 231250Z 12017KT CAVOK 31/04 Q1012",
+   "wind_dir": 120,
+   "wind_kt": 17,
+   "surface": "DRY",
+   "temp": "HOT",
+   "req_cap": 0,
+   "xw": 3,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 200
+  },
+  {
+   "id": "R25",
+   "desig": "05",
+   "hdg": 50,
+   "lda_m": 1440,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "A",
+   "cap": 1,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KRUM",
+   "ad_name": "Rumack Regional",
+   "elev_ft": 640,
+   "rffs": 6,
+   "aerodrome_cat": "A",
+   "metar": "METAR KRUM 231250Z 03020KT 2500 -SN BKN008 M02/M04 Q1021",
+   "wind_dir": 30,
+   "wind_kt": 20,
+   "surface": "CONTAM",
+   "temp": "COOL",
+   "req_cap": 1,
+   "xw": 7,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R26",
+   "desig": "09",
+   "hdg": 90,
+   "lda_m": 2190,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "A",
+   "cap": 1,
+   "max_cat": "C",
+   "steep": true,
+   "ad_id": "KRUM",
+   "ad_name": "Rumack Regional",
+   "elev_ft": 640,
+   "rffs": 6,
+   "aerodrome_cat": "A",
+   "metar": "METAR KRUM 231250Z 03020KT 2500 -SN BKN008 M02/M04 Q1021",
+   "wind_dir": 30,
+   "wind_kt": 20,
+   "surface": "CONTAM",
+   "temp": "COOL",
+   "req_cap": 1,
+   "xw": 17,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R27",
+   "desig": "22",
+   "hdg": 220,
+   "lda_m": 2490,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "C",
+   "cap": 2,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KKRM",
+   "ad_name": "Kramer County",
+   "elev_ft": 850,
+   "rffs": 7,
+   "aerodrome_cat": "A",
+   "metar": "METAR KKRM 231250Z 12018KT 1200 R22/1400 RA BR BKN003 14/13 Q1010",
+   "wind_dir": 120,
+   "wind_kt": 18,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 2,
+   "xw": 18,
+   "tw": 3,
+   "tw_pen_m": 100,
+   "hot_m": 0
+  },
+  {
+   "id": "R28",
+   "desig": "16",
+   "hdg": 160,
+   "lda_m": 1980,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "B",
+   "cap": 2,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KKRM",
+   "ad_name": "Kramer County",
+   "elev_ft": 850,
+   "rffs": 7,
+   "aerodrome_cat": "A",
+   "metar": "METAR KKRM 231250Z 12018KT 1200 R22/1400 RA BR BKN003 14/13 Q1010",
+   "wind_dir": 120,
+   "wind_kt": 18,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 2,
+   "xw": 12,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R29",
+   "desig": "15",
+   "hdg": 150,
+   "lda_m": 2100,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "A",
+   "cap": 1,
+   "max_cat": "C",
+   "steep": true,
+   "ad_id": "KSTR",
+   "ad_name": "Striker Field",
+   "elev_ft": 2100,
+   "rffs": 8,
+   "aerodrome_cat": "A",
+   "metar": "METAR KSTR 231250Z 01018KT 3000 -RA BKN010 12/10 Q1018",
+   "wind_dir": 10,
+   "wind_kt": 18,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 12,
+   "tw": 14,
+   "tw_pen_m": 300,
+   "hot_m": 0
+  },
+  {
+   "id": "R30",
+   "desig": "07",
+   "hdg": 70,
+   "lda_m": 2500,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "B",
+   "cap": 1,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KSTR",
+   "ad_name": "Striker Field",
+   "elev_ft": 2100,
+   "rffs": 8,
+   "aerodrome_cat": "A",
+   "metar": "METAR KSTR 231250Z 01018KT 3000 -RA BKN010 12/10 Q1018",
+   "wind_dir": 10,
+   "wind_kt": 18,
+   "surface": "WET",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 16,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R31",
+   "desig": "16",
+   "hdg": 160,
+   "lda_m": 2700,
+   "width_m": 45,
+   "max_code": "D",
+   "min_code": "A",
+   "cap": 2,
+   "max_cat": "D",
+   "steep": false,
+   "ad_id": "KBST",
+   "ad_name": "Basta Bay",
+   "elev_ft": 15,
+   "rffs": 5,
+   "aerodrome_cat": "A",
+   "metar": "METAR KBST 231250Z 11024KT 4000 BR BKN012 15/12 Q1009",
+   "wind_dir": 110,
+   "wind_kt": 24,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 18,
+   "tw": 0,
+   "tw_pen_m": 0,
+   "hot_m": 0
+  },
+  {
+   "id": "R32",
+   "desig": "22",
+   "hdg": 220,
+   "lda_m": 1290,
+   "width_m": 45,
+   "max_code": "C",
+   "min_code": "C",
+   "cap": 2,
+   "max_cat": "C",
+   "steep": false,
+   "ad_id": "KBST",
+   "ad_name": "Basta Bay",
+   "elev_ft": 15,
+   "rffs": 5,
+   "aerodrome_cat": "A",
+   "metar": "METAR KBST 231250Z 11024KT 4000 BR BKN012 15/12 Q1009",
+   "wind_dir": 110,
+   "wind_kt": 24,
+   "surface": "DRY",
+   "temp": "STD",
+   "req_cap": 1,
+   "xw": 23,
+   "tw": 8,
+   "tw_pen_m": 200,
+   "hot_m": 0
+  }
+ ],
+ "captains": [
+  {
+   "id": "CP01",
+   "name": "A. Hudson",
+   "age": 58,
+   "ht": 18760,
+   "htype": 600,
+   "cap": 4,
+   "ratings": [
+    "A350",
+    "B747"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "C04"
+  },
+  {
+   "id": "CP02",
+   "name": "B. Andersonn",
+   "age": 60,
+   "ht": 19677,
+   "htype": 811,
+   "cap": 3,
+   "ratings": [
+    "B787"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "C23"
+  },
+  {
+   "id": "CP03",
+   "name": "C. Gimli",
+   "age": 61,
+   "ht": 20294,
+   "htype": 1022,
+   "cap": 4,
+   "ratings": [
+    "B747",
+    "B777",
+    "B787"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "south asian"
+   },
+   "card_no": "C02"
+  },
+  {
+   "id": "CP04",
+   "name": "D. Cochrane",
+   "age": 62,
+   "ht": 20502,
+   "htype": 1233,
+   "cap": 3,
+   "ratings": [
+    "A300/A310",
+    "A330",
+    "A350"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C14"
+  },
+  {
+   "id": "CP05",
+   "name": "E. Jakarta",
+   "age": 49,
+   "ht": 15528,
+   "htype": 1444,
+   "cap": 4,
+   "ratings": [
+    "B757/B767",
+    "B777",
+    "B787"
+   ],
+   "catc": [
+    "KMGD",
+    "KSHK"
+   ],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "C16"
+  },
+  {
+   "id": "CP06",
+   "name": "F. Bullards",
+   "age": 57,
+   "ht": 19025,
+   "htype": 1655,
+   "cap": 3,
+   "ratings": [
+    "A330",
+    "A350",
+    "A380"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "C19"
+  },
+  {
+   "id": "CP07",
+   "name": "G. Azores",
+   "age": 52,
+   "ht": 16362,
+   "htype": 1866,
+   "cap": 4,
+   "ratings": [
+    "B737NG",
+    "B787"
+   ],
+   "catc": [
+    "KMGD",
+    "KSHK"
+   ],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "middle eastern"
+   },
+   "card_no": "C10"
+  },
+  {
+   "id": "CP08",
+   "name": "H. Auriole",
+   "age": 46,
+   "ht": 13979,
+   "htype": 2077,
+   "cap": 1,
+   "ratings": [
+    "B737NG",
+    "B787"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C20"
+  },
+  {
+   "id": "CP09",
+   "name": "J. Oveur",
+   "age": 63,
+   "ht": 21256,
+   "htype": 2288,
+   "cap": 2,
+   "ratings": [
+    "A300/A310",
+    "A320"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "east asian"
+   },
+   "card_no": "C13"
+  },
+  {
+   "id": "CP10",
+   "name": "K. Changi",
+   "age": 44,
+   "ht": 13413,
+   "htype": 2499,
+   "cap": 4,
+   "ratings": [
+    "A320",
+    "A321",
+    "E-JET"
+   ],
+   "catc": [
+    "KSHK",
+    "KMGD"
+   ],
+   "sp": false,
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "south asian"
+   },
+   "card_no": "C07"
+  },
+  {
+   "id": "CP11",
+   "name": "L. Murdock",
+   "age": 48,
+   "ht": 15230,
+   "htype": 2710,
+   "cap": 2,
+   "ratings": [
+    "B737NG",
+    "B757/B767"
+   ],
+   "catc": [
+    "KMGD",
+    "KOTT"
+   ],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "latin american"
+   },
+   "card_no": "C24"
+  },
+  {
+   "id": "CP12",
+   "name": "M. Shannon",
+   "age": 51,
+   "ht": 15927,
+   "htype": 2921,
+   "cap": 4,
+   "ratings": [
+    "B737-900",
+    "B737NG",
+    "B757/B767"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "middle eastern"
+   },
+   "card_no": "C03"
+  },
+  {
+   "id": "CP13",
+   "name": "N. Lindberg",
+   "age": 42,
+   "ht": 12284,
+   "htype": 3132,
+   "cap": 2,
+   "ratings": [
+    "A320",
+    "A321"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "C15"
+  },
+  {
+   "id": "CP14",
+   "name": "P. Keflavik",
+   "age": 47,
+   "ht": 14521,
+   "htype": 3343,
+   "cap": 4,
+   "ratings": [
+    "A320"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C21"
+  },
+  {
+   "id": "CP15",
+   "name": "R. Basta",
+   "age": 53,
+   "ht": 17178,
+   "htype": 3554,
+   "cap": 2,
+   "ratings": [
+    "B737-900",
+    "B737NG",
+    "B757/B767"
+   ],
+   "catc": [
+    "KMGD",
+    "KOTT"
+   ],
+   "sp": false,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "south asian"
+   },
+   "card_no": "C09"
+  },
+  {
+   "id": "CP16",
+   "name": "S. Jamess",
+   "age": 45,
+   "ht": 13955,
+   "htype": 3765,
+   "cap": 3,
+   "ratings": [
+    "CRJ900",
+    "E-JET",
+    "E-JET-E2"
+   ],
+   "catc": [
+    "KSHK",
+    "KMGD"
+   ],
+   "sp": false,
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "C12"
+  },
+  {
+   "id": "CP17",
+   "name": "T. McCroskey",
+   "age": 50,
+   "ht": 15492,
+   "htype": 3976,
+   "cap": 2,
+   "ratings": [
+    "A321",
+    "E-JET",
+    "E-JET-E2"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "C27"
+  },
+  {
+   "id": "CP18",
+   "name": "V. Earhardt",
+   "age": 43,
+   "ht": 12689,
+   "htype": 4187,
+   "cap": 3,
+   "ratings": [
+    "CRJ200",
+    "CRJ900",
+    "E-JET"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C30"
+  },
+  {
+   "id": "CP19",
+   "name": "W. Striker",
+   "age": 41,
+   "ht": 11986,
+   "htype": 36,
+   "cap": 1,
+   "ratings": [
+    "BAE146",
+    "CRJ900"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": true,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "middle eastern"
+   },
+   "card_no": "C05"
+  },
+  {
+   "id": "CP20",
+   "name": "A. Wideroy",
+   "age": 56,
+   "ht": 18423,
+   "htype": 4609,
+   "cap": 3,
+   "ratings": [
+    "ATR72",
+    "BAE146",
+    "DHC8",
+    "E-JET"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C22"
+  },
+  {
+   "id": "CP21",
+   "name": "C. Dickinson",
+   "age": 39,
+   "ht": 11420,
+   "htype": 50,
+   "cap": 1,
+   "ratings": [
+    "ATR42",
+    "ATR72"
+   ],
+   "catc": [],
+   "sp": false,
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "east asian"
+   },
+   "card_no": "C11"
+  },
+  {
+   "id": "CP22",
+   "name": "C. Battin",
+   "age": 55,
+   "ht": 17637,
+   "htype": 5031,
+   "cap": 2,
+   "ratings": [
+    "ATR42",
+    "ATR72",
+    "SF340"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C26"
+  },
+  {
+   "id": "CP23",
+   "name": "D. Postt",
+   "age": 44,
+   "ht": 13094,
+   "htype": 5242,
+   "cap": 1,
+   "ratings": [
+    "ATR42",
+    "ATR72",
+    "DHC8"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "C01"
+  },
+  {
+   "id": "CP24",
+   "name": "E. Hammen",
+   "age": 38,
+   "ht": 10711,
+   "htype": 71,
+   "cap": 2,
+   "ratings": [
+    "ATR72",
+    "BE300",
+    "SF340"
+   ],
+   "catc": [
+    "KOTT",
+    "KJNY"
+   ],
+   "sp": false,
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "middle eastern"
+   },
+   "card_no": "C25"
+  },
+  {
+   "id": "CP25",
+   "name": "F. Markam",
+   "age": 40,
+   "ht": 11688,
+   "htype": 5664,
+   "cap": 0,
+   "ratings": [
+    "BE300"
+   ],
+   "catc": [
+    "KOTT",
+    "KJNY"
+   ],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C08"
+  },
+  {
+   "id": "CP26",
+   "name": "G. Johnsson",
+   "age": 36,
+   "ht": 10145,
+   "htype": 675,
+   "cap": 1,
+   "ratings": [
+    "BE300",
+    "C208",
+    "PC12"
+   ],
+   "catc": [
+    "KJNY"
+   ],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C32"
+  },
+  {
+   "id": "CP27",
+   "name": "H. Browne",
+   "age": 54,
+   "ht": 17491,
+   "htype": 886,
+   "cap": 1,
+   "ratings": [
+    "BE300",
+    "PC12",
+    "SF340"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "black"
+   },
+   "card_no": "C18"
+  },
+  {
+   "id": "CP28",
+   "name": "K. Mockk",
+   "age": 43,
+   "ht": 12659,
+   "htype": 1097,
+   "cap": 1,
+   "ratings": [
+    "C525",
+    "PA46",
+    "SF50"
+   ],
+   "catc": [
+    "KJNY"
+   ],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C06"
+  },
+  {
+   "id": "CP29",
+   "name": "K. Scotte",
+   "age": 37,
+   "ht": 10276,
+   "htype": 1308,
+   "cap": 2,
+   "ratings": [
+    "C525",
+    "PA46"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C17"
+  },
+  {
+   "id": "CP30",
+   "name": "L. Rutann",
+   "age": 35,
+   "ht": 9573,
+   "htype": 1519,
+   "cap": 1,
+   "ratings": [
+    "C525"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "C31"
+  },
+  {
+   "id": "CP31",
+   "name": "M. Fossitt",
+   "age": 59,
+   "ht": 19790,
+   "htype": 1730,
+   "cap": 2,
+   "ratings": [
+    "PA46",
+    "PC12",
+    "TBM"
+   ],
+   "catc": [],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "C29"
+  },
+  {
+   "id": "CP32",
+   "name": "N. Quimbie",
+   "age": 41,
+   "ht": 11667,
+   "htype": 1941,
+   "cap": 0,
+   "ratings": [
+    "C525"
+   ],
+   "catc": [
+    "KOTT"
+   ],
+   "sp": true,
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "C28"
+  }
+ ],
+ "first_officers": [
+  {
+   "id": "FO01",
+   "name": "H. Toronto",
+   "age": 34,
+   "ht": 2900,
+   "htype": 180,
+   "cap": 4,
+   "ratings": [
+    "A330",
+    "A350",
+    "A380",
+    "B747",
+    "B777"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "east asian"
+   },
+   "card_no": "F03"
+  },
+  {
+   "id": "FO02",
+   "name": "J. Blufford",
+   "age": 31,
+   "ht": 2481,
+   "htype": 277,
+   "cap": 3,
+   "ratings": [
+    "B747",
+    "B777",
+    "B787"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "F01"
+  },
+  {
+   "id": "FO03",
+   "name": "K. Warnerr",
+   "age": 45,
+   "ht": 4952,
+   "htype": 374,
+   "cap": 4,
+   "ratings": [
+    "A330",
+    "B787"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "F02"
+  },
+  {
+   "id": "FO04",
+   "name": "L. Kramer",
+   "age": 29,
+   "ht": 2323,
+   "htype": 27,
+   "cap": 3,
+   "ratings": [
+    "A300/A310",
+    "A350"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "east asian"
+   },
+   "card_no": "F04"
+  },
+  {
+   "id": "FO05",
+   "name": "M. Colemann",
+   "age": 37,
+   "ht": 3774,
+   "htype": 568,
+   "cap": 4,
+   "ratings": [
+    "B737NG",
+    "B757/B767",
+    "B787"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "black"
+   },
+   "card_no": "F07"
+  },
+  {
+   "id": "FO06",
+   "name": "N. Sintess",
+   "age": 33,
+   "ht": 2785,
+   "htype": 665,
+   "cap": 2,
+   "ratings": [
+    "A350"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "F14"
+  },
+  {
+   "id": "FO07",
+   "name": "P. Pigot",
+   "age": 41,
+   "ht": 4236,
+   "htype": 42,
+   "cap": 4,
+   "ratings": [
+    "B737NG",
+    "B787"
+   ],
+   "catc": [
+    "KMGD",
+    "KSHK"
+   ],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "middle eastern"
+   },
+   "card_no": "F05"
+  },
+  {
+   "id": "FO08",
+   "name": "R. Mutch",
+   "age": 36,
+   "ht": 3477,
+   "htype": 47,
+   "cap": 3,
+   "ratings": [
+    "B737-900",
+    "B737NG",
+    "B757/B767",
+    "B777",
+    "B787"
+   ],
+   "catc": [
+    "KMGD",
+    "KOTT"
+   ],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "F12"
+  },
+  {
+   "id": "FO09",
+   "name": "S. Petersonn",
+   "age": 48,
+   "ht": 5608,
+   "htype": 956,
+   "cap": 2,
+   "ratings": [
+    "A300/A310",
+    "A320",
+    "A321",
+    "A330",
+    "A350"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "black"
+   },
+   "card_no": "F10"
+  },
+  {
+   "id": "FO10",
+   "name": "T. Hazzy",
+   "age": 28,
+   "ht": 1899,
+   "htype": 57,
+   "cap": 4,
+   "ratings": [
+    "A320",
+    "A321",
+    "E-JET",
+    "E-JET-E2"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "south asian"
+   },
+   "card_no": "F19"
+  },
+  {
+   "id": "FO11",
+   "name": "V. Larocque",
+   "age": 32,
+   "ht": 2670,
+   "htype": 1150,
+   "cap": 2,
+   "ratings": [
+    "B737-900",
+    "B737NG",
+    "B757/B767"
+   ],
+   "catc": [
+    "KMGD",
+    "KJNY"
+   ],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "F11"
+  },
+  {
+   "id": "FO12",
+   "name": "W. Tacos",
+   "age": 39,
+   "ht": 3951,
+   "htype": 67,
+   "cap": 4,
+   "ratings": [
+    "B737NG"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "F06"
+  },
+  {
+   "id": "FO13",
+   "name": "A. Jazzz",
+   "age": 27,
+   "ht": 2002,
+   "htype": 72,
+   "cap": 2,
+   "ratings": [
+    "A300/A310",
+    "A320",
+    "A321"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "east asian"
+   },
+   "card_no": "F24"
+  },
+  {
+   "id": "FO14",
+   "name": "B. Yeger",
+   "age": 35,
+   "ht": 3453,
+   "htype": 1441,
+   "cap": 4,
+   "ratings": [
+    "A300/A310",
+    "A320",
+    "A321",
+    "A330"
+   ],
+   "catc": [
+    "KSHK"
+   ],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "F22"
+  },
+  {
+   "id": "FO15",
+   "name": "C. Nifty",
+   "age": 30,
+   "ht": 2294,
+   "htype": 12,
+   "cap": 2,
+   "ratings": [
+    "B737NG",
+    "B757/B767"
+   ],
+   "catc": [
+    "KMGD"
+   ],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "f",
+    "heritage": "latin american"
+   },
+   "card_no": "F20"
+  },
+  {
+   "id": "FO16",
+   "name": "D. Goosebay",
+   "age": 42,
+   "ht": 4425,
+   "htype": 1635,
+   "cap": 3,
+   "ratings": [
+    "CRJ200",
+    "CRJ900",
+    "E-JET",
+    "E-JET-E2"
+   ],
+   "catc": [
+    "KSHK"
+   ],
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "east asian"
+   },
+   "card_no": "F18"
+  },
+  {
+   "id": "FO17",
+   "name": "E. Vixen",
+   "age": 26,
+   "ht": 1796,
+   "htype": 22,
+   "cap": 2,
+   "ratings": [
+    "A320",
+    "E-JET"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "south asian"
+   },
+   "card_no": "F09"
+  },
+  {
+   "id": "FO18",
+   "name": "F. Jemisson",
+   "age": 38,
+   "ht": 3927,
+   "htype": 1829,
+   "cap": 3,
+   "ratings": [
+    "CRJ200",
+    "CRJ900",
+    "E-JET",
+    "E-JET-E2"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "black"
+   },
+   "card_no": "F16"
+  },
+  {
+   "id": "FO19",
+   "name": "G. Slugr",
+   "age": 25,
+   "ht": 1408,
+   "htype": 32,
+   "cap": 2,
+   "ratings": [
+    "BAE146",
+    "CRJ200",
+    "CRJ900",
+    "DHC8"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "middle eastern"
+   },
+   "card_no": "F08"
+  },
+  {
+   "id": "FO20",
+   "name": "H. Hoovre",
+   "age": 44,
+   "ht": 4729,
+   "htype": 2023,
+   "cap": 3,
+   "ratings": [
+    "ATR72",
+    "BAE146",
+    "DHC8",
+    "E-JET",
+    "E-JET-E2"
+   ],
+   "catc": [],
+   "low_exp": false,
+   "steep": true,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "F17"
+  },
+  {
+   "id": "FO21",
+   "name": "J. Barbq",
+   "age": 24,
+   "ht": 1420,
+   "htype": 42,
+   "cap": 1,
+   "ratings": [
+    "ATR42",
+    "ATR72",
+    "DHC8"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "white"
+   },
+   "card_no": "F21"
+  },
+  {
+   "id": "FO22",
+   "name": "K. Rumack",
+   "age": 46,
+   "ht": 5251,
+   "htype": 2217,
+   "cap": 2,
+   "ratings": [
+    "ATR42",
+    "ATR72",
+    "SF340"
+   ],
+   "catc": [
+    "KOTT",
+    "KMGD"
+   ],
+   "low_exp": false,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "south asian"
+   },
+   "card_no": "F15"
+  },
+  {
+   "id": "FO23",
+   "name": "L. Itawt",
+   "age": 29,
+   "ht": 2052,
+   "htype": 52,
+   "cap": 1,
+   "ratings": [
+    "ATR42",
+    "ATR72",
+    "BAE146",
+    "DHC8"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": true,
+   "portrait": {
+    "sex": "f",
+    "heritage": "black"
+   },
+   "card_no": "F23"
+  },
+  {
+   "id": "FO24",
+   "name": "M. Pudye",
+   "age": 33,
+   "ht": 2823,
+   "htype": 57,
+   "cap": 2,
+   "ratings": [
+    "ATR42",
+    "ATR72",
+    "SF340"
+   ],
+   "catc": [],
+   "low_exp": true,
+   "steep": false,
+   "portrait": {
+    "sex": "m",
+    "heritage": "white"
+   },
+   "card_no": "F13"
+  }
+ ],
+ "nudges": [
+  [
+   "steep",
+   "R19",
+   "True"
+  ],
+  [
+   "mincode",
+   "R10",
+   "B"
+  ],
+  [
+   "mincode",
+   "R09",
+   "B"
+  ],
+  [
+   "mincode",
+   "R16",
+   "B"
+  ],
+  [
+   "cptcap",
+   "CP25",
+   "1"
+  ],
+  [
+   "mincode",
+   "R12",
+   "B"
+  ],
+  [
+   "mincode",
+   "R17",
+   "B"
+  ],
+  [
+   "cptrating",
+   "CP32",
+   "TBM"
+  ],
+  [
+   "cptrating",
+   "CP30",
+   "TBM"
+  ],
+  [
+   "cptrating",
+   "CP28",
+   "TBM"
+  ],
+  [
+   "rwycap",
+   "R11",
+   "0"
+  ],
+  [
+   "rwycap",
+   "R24",
+   "0"
+  ],
+  [
+   "mincode",
+   "R28",
+   "B"
+  ],
+  [
+   "mincode",
+   "R27",
+   "B"
+  ],
+  [
+   "mincode",
+   "R18",
+   "B"
+  ],
+  [
+   "lda",
+   "R10",
+   "1290"
+  ],
+  [
+   "lda",
+   "R23",
+   "2140"
+  ],
+  [
+   "lda",
+   "R12",
+   "1440"
+  ],
+  [
+   "lda",
+   "R12",
+   "1290"
+  ],
+  [
+   "cptrating",
+   "CP03",
+   "A380"
+  ],
+  [
+   "cptrating",
+   "CP29",
+   "TBM"
+  ],
+  [
+   "cptcap",
+   "CP27",
+   "1"
+  ],
+  [
+   "forating",
+   "FO06",
+   "A380"
+  ],
+  [
+   "rffs",
+   "KOVR",
+   "9"
+  ],
+  [
+   "cptrating",
+   "CP01",
+   "A380"
+  ],
+  [
+   "forating",
+   "FO03",
+   "A380"
+  ],
+  [
+   "surface",
+   "KSTR",
+   "WET"
+  ],
+  [
+   "cptrating",
+   "CP30",
+   "SF50"
+  ],
+  [
+   "maxcode",
+   "R24",
+   "A"
+  ],
+  [
+   "cptrating",
+   "CP32",
+   "SF50"
+  ],
+  [
+   "lda",
+   "R23",
+   "2050"
+  ],
+  [
+   "cptrating",
+   "CP32",
+   "PA46"
+  ],
+  [
+   "adcatb",
+   "KJNY",
+   "None"
+  ],
+  [
+   "cptrating",
+   "CP30",
+   "PA46"
+  ],
+  [
+   "lda",
+   "R32",
+   "1440"
+  ],
+  [
+   "mincode",
+   "R27",
+   "C"
+  ],
+  [
+   "lda",
+   "R32",
+   "1290"
+  ],
+  [
+   "cptrating",
+   "CP25",
+   "C208"
+  ],
+  [
+   "mincode",
+   "R30",
+   "B"
+  ],
+  [
+   "cptrating",
+   "CP25",
+   "PC12"
+  ],
+  [
+   "mincode",
+   "R11",
+   "B"
+  ],
+  [
+   "mincode",
+   "R23",
+   "C"
+  ],
+  [
+   "mincode",
+   "R32",
+   "C"
+  ],
+  [
+   "mincode",
+   "R07",
+   "B"
+  ],
+  [
+   "mincode",
+   "R12",
+   "C"
+  ],
+  [
+   "lda",
+   "R03",
+   "2590"
+  ],
+  [
+   "cptcap",
+   "CP25",
+   "0"
+  ],
+  [
+   "lda",
+   "R13",
+   "2240"
+  ],
+  [
+   "lda",
+   "R14",
+   "2240"
+  ],
+  [
+   "cptrating",
+   "CP02",
+   "B747"
+  ],
+  [
+   "forating",
+   "FO03",
+   "B747"
+  ],
+  [
+   "lda",
+   "R05",
+   "2590"
+  ],
+  [
+   "cptcap",
+   "CP19",
+   "1"
+  ],
+  [
+   "cptcap",
+   "CP32",
+   "0"
+  ],
+  [
+   "lda",
+   "R10",
+   "1110"
+  ],
+  [
+   "forating",
+   "FO13",
+   "A330"
+  ],
+  [
+   "mincode",
+   "R06",
+   "C"
+  ],
+  [
+   "mincode",
+   "R17",
+   "C"
+  ],
+  [
+   "cptrating",
+   "CP19",
+   "CRJ200"
+  ],
+  [
+   "cptrating",
+   "CP21",
+   "DHC8"
+  ],
+  [
+   "forating",
+   "FO04",
+   "A330"
+  ],
+  [
+   "mincode",
+   "R16",
+   "C"
+  ],
+  [
+   "lda",
+   "R03",
+   "2470"
+  ],
+  [
+   "forating",
+   "FO03",
+   "B777"
+  ],
+  [
+   "lda",
+   "R14",
+   "2140"
+  ],
+  [
+   "forating",
+   "FO07",
+   "B777"
+  ],
+  [
+   "lda",
+   "R13",
+   "2140"
+  ],
+  [
+   "forating",
+   "FO05",
+   "B777"
+  ],
+  [
+   "cptrating",
+   "CP02",
+   "B777"
+  ],
+  [
+   "cptrating",
+   "CP24",
+   "ATR42"
+  ],
+  [
+   "lda",
+   "R12",
+   "1170"
+  ],
+  [
+   "lda",
+   "R14",
+   "2040"
+  ],
+  [
+   "focap",
+   "FO06",
+   "2"
+  ],
+  [
+   "adcatb",
+   "KSHK",
+   "None"
+  ],
+  [
+   "forating",
+   "FO15",
+   "B737-900"
+  ],
+  [
+   "forating",
+   "FO17",
+   "E-JET-E2"
+  ],
+  [
+   "forating",
+   "FO06",
+   "A330"
+  ],
+  [
+   "cptrating",
+   "CP09",
+   "A330"
+  ],
+  [
+   "cptrating",
+   "CP09",
+   "A350"
+  ],
+  [
+   "lda",
+   "R11",
+   "1090"
+  ],
+  [
+   "cptrating",
+   "CP01",
+   "A330"
+  ],
+  [
+   "adcatb",
+   "KOTT",
+   "None"
+  ],
+  [
+   "cptrating",
+   "CP08",
+   "B737-900"
+  ],
+  [
+   "cptrating",
+   "CP13",
+   "A300/A310"
+  ],
+  [
+   "cptrating",
+   "CP14",
+   "A300/A310"
+  ],
+  [
+   "cptrating",
+   "CP07",
+   "B737-900"
+  ],
+  [
+   "forating",
+   "FO12",
+   "B737-900"
+  ],
+  [
+   "rwycap",
+   "R26",
+   "1"
+  ],
+  [
+   "forating",
+   "FO07",
+   "B737-900"
+  ],
+  [
+   "maxcat",
+   "R07",
+   "C"
+  ],
+  [
+   "folow",
+   "FO12",
+   "True"
+  ],
+  [
+   "lda",
+   "R06",
+   "1780"
+  ],
+  [
+   "cptcap",
+   "CP08",
+   "2"
+  ],
+  [
+   "cptrating",
+   "CP11",
+   "B737-900"
+  ],
+  [
+   "maxcat",
+   "R14",
+   "C"
+  ],
+  [
+   "cptrating",
+   "CP23",
+   "BAE146"
+  ],
+  [
+   "steep",
+   "R26",
+   "True"
+  ],
+  [
+   "folow",
+   "FO07",
+   "True"
+  ],
+  [
+   "forating",
+   "FO17",
+   "A321"
+  ],
+  [
+   "cptrating",
+   "CP14",
+   "A321"
+  ],
+  [
+   "cptrating",
+   "CP08",
+   "B757/B767"
+  ],
+  [
+   "cptrating",
+   "CP07",
+   "B757/B767"
+  ],
+  [
+   "forating",
+   "FO12",
+   "B757/B767"
+  ],
+  [
+   "forating",
+   "FO07",
+   "B757/B767"
+  ],
+  [
+   "cptcap",
+   "CP08",
+   "1"
+  ],
+  [
+   "adcatb",
+   "KMGD",
+   "None"
+  ],
+  [
+   "lda",
+   "R25",
+   "1420"
+  ],
+  [
+   "rwycap",
+   "R25",
+   "1"
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+=============================================================================
+OPTIONAL — the card back works without this. render.py already draws a vector
+wind rose and typesets EATM-CERT and AVIATION CTF 2026 around it. Generate this
+only if you want illustrated artwork in the centre instead.
+
+SETTINGS — set these in Abacus. DO NOT PASTE THIS BLOCK.
+  File format    PNG
+  Aspect ratio   1:1 SQUARE  (not 16:9 — this one is different)
+  Output size    1024 x 1024 px or larger
+  Save as        build/print/art/BACK.png
+=============================================================================
+PASTE EVERYTHING BELOW THIS LINE
+-----------------------------------------------------------------------------
+
+An aeronautical wind rose medallion, centred, filling the square frame, drawn as a
+flat two-colour engraving in the style of a 1950s aviation chart.
+
+- Eight long tapered points at the cardinal and intercardinal bearings, meeting at a
+  small open circle at the exact centre
+- Each point split lengthwise: one half deep navy, the other half warm mustard gold,
+  so the rose reads as alternating light and dark
+- A thinner secondary set of eight short points between the main ones, in deeper red
+- Two concentric thin gold rings enclosing the rose
+- A fine degree scale around the outer ring, ticked every 10 degrees with longer
+  ticks every 30
+- Perfectly symmetric: identical when rotated 180 degrees
+- Background a single flat deep navy, no scenery, no gradient, no vignette
+
+Flat offset lithography on aged paper: visible halftone texture, slightly faded ink,
+fine paper grain, very slight colour misregistration. Palette limited to deep navy,
+mustard gold and dark red. No gradients, no gloss, no 3D, no shadows, no perspective.
+
+No text, numbers, letters, logos or captions anywhere in the image. The lettering is
+printed separately and will collide with anything added here.
+
+-----------------------------------------------------------------------------
+ALTERNATIVE — a radar scope instead. Same settings, same no-text rule:
+
+A circular radar PPI scope seen head on, filling the square frame. Dark navy screen,
+four concentric range rings in faint green, a fine bearing graticule every 30 degrees,
+a single sweep arm at the one o'clock position with a soft decaying green trail, and
+about thirty small bright green blips at irregular ranges and bearings. Flat 1950s
+instrument illustration, visible halftone texture, aged paper, no glow bloom, no lens
+effects, no text.

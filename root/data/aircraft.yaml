@@ -1,0 +1,48 @@
+# INPUT — aircraft physical data. build/deck.json holds what is printed.
+# Only real, checkable facts live here. Code letter, RFFS category and approach
+# category are DERIVED in src/model.py from span, length and VAT.
+# Dimensions from manufacturer airport planning documents (Boeing ACAP / Airbus AC).
+# ldr_dry_m is the FACTORED landing distance required (CAT.POL.A.230 already applied)
+# at the reference landing mass. See "Simplifications" in README.md.
+# xw_* are OPERATOR crosswind limits, not AFM demonstrated values.
+
+- {id: AC01, type: "Airbus A380-800",        span_m: 79.75, length_m: 72.72, fus_w_m: 7.14, vat_kt: 138, ldr_dry_m: 1980, xw: [35,30,25], tw_max: 10, cap: 4, steep: false, sp: false, min_fuel: false}
+- {id: AC02, type: "Boeing 777-300ER",       span_m: 64.80, length_m: 73.86, fus_w_m: 6.20, vat_kt: 149, ldr_dry_m: 2180, xw: [35,30,25], tw_max: 15, cap: 4, steep: false, sp: false, min_fuel: false}
+- {id: AC03, type: "Boeing 747-400F",        span_m: 64.44, length_m: 70.66, fus_w_m: 6.50, vat_kt: 152, ldr_dry_m: 2280, xw: [33,28,22], tw_max: 10, cap: 3, steep: false, sp: false, min_fuel: false}
+- {id: AC04, type: "Airbus A330-300",        span_m: 60.30, length_m: 63.69, fus_w_m: 5.64, vat_kt: 140, ldr_dry_m: 2080, xw: [33,28,22], tw_max: 10, cap: 3, steep: false, sp: false, min_fuel: false}
+- {id: AC05, type: "Boeing 787-9",           span_m: 60.12, length_m: 62.81, fus_w_m: 5.77, vat_kt: 145, ldr_dry_m: 1880, xw: [33,28,22], tw_max: 15, cap: 4, steep: false, sp: false, min_fuel: false}
+- {id: AC06, type: "Airbus A350-900",        span_m: 64.75, length_m: 66.80, fus_w_m: 5.96, vat_kt: 140, ldr_dry_m: 1780, xw: [35,30,25], tw_max: 15, cap: 4, steep: false, sp: false, min_fuel: false}
+
+- {id: AC07, type: "Boeing 767-300ER",       span_m: 47.57, length_m: 54.94, fus_w_m: 5.03, vat_kt: 140, ldr_dry_m: 1880, xw: [33,28,22], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: false}
+- {id: AC08, type: "Boeing 757-200",         span_m: 38.05, length_m: 47.32, fus_w_m: 3.76, vat_kt: 135, ldr_dry_m: 1520, xw: [33,28,22], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: true}
+- {id: AC09, type: "Airbus A310-300",        span_m: 43.90, length_m: 46.66, fus_w_m: 5.64, vat_kt: 135, ldr_dry_m: 1760, xw: [30,25,20], tw_max: 10, cap: 2, steep: false, sp: false, min_fuel: false}
+
+- {id: AC10, type: "Airbus A321neo",         span_m: 35.80, length_m: 44.51, fus_w_m: 3.95, vat_kt: 138, ldr_dry_m: 1760, xw: [33,28,20], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: false}
+- {id: AC11, type: "Boeing 737-900ER",       span_m: 35.79, length_m: 42.11, fus_w_m: 3.76, vat_kt: 146, ldr_dry_m: 1850, xw: [33,28,20], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: false}
+- {id: AC12, type: "Boeing 737-800",         span_m: 35.79, length_m: 39.47, fus_w_m: 3.76, vat_kt: 138, ldr_dry_m: 1670, xw: [33,28,20], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: false}
+- {id: AC13, type: "Airbus A320-200",        span_m: 35.80, length_m: 37.57, fus_w_m: 3.95, vat_kt: 138, ldr_dry_m: 1580, xw: [33,28,20], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: true}
+- {id: AC14, type: "Airbus A319",            span_m: 35.80, length_m: 33.84, fus_w_m: 3.95, vat_kt: 133, ldr_dry_m: 1400, xw: [33,28,20], tw_max: 15, cap: 4, steep: false, sp: false, min_fuel: false}
+- {id: AC15, type: "Boeing 737-700",         span_m: 35.79, length_m: 33.63, fus_w_m: 3.76, vat_kt: 133, ldr_dry_m: 1490, xw: [33,28,20], tw_max: 15, cap: 3, steep: false, sp: false, min_fuel: true}
+
+- {id: AC16, type: "Embraer E190",           span_m: 28.72, length_m: 36.24, fus_w_m: 3.01, vat_kt: 130, ldr_dry_m: 1370, xw: [30,25,18], tw_max: 10, cap: 3, steep: true,  sp: false, min_fuel: false}
+- {id: AC17, type: "Embraer E195-E2",        span_m: 35.10, length_m: 41.50, fus_w_m: 3.01, vat_kt: 132, ldr_dry_m: 1460, xw: [30,25,18], tw_max: 15, cap: 3, steep: true , sp: false, min_fuel: false}
+- {id: AC18, type: "Bombardier CRJ900",      span_m: 24.85, length_m: 36.40, fus_w_m: 2.69, vat_kt: 136, ldr_dry_m: 1550, xw: [30,25,18], tw_max: 10, cap: 2, steep: false, sp: false, min_fuel: false}
+- {id: AC19, type: "Bombardier CRJ200",      span_m: 21.21, length_m: 26.77, fus_w_m: 2.69, vat_kt: 137, ldr_dry_m: 1280, xw: [27,22,16], tw_max: 10, cap: 2, steep: false, sp: false, min_fuel: false}
+- {id: AC20, type: "Avro RJ85",              span_m: 26.34, length_m: 28.60, fus_w_m: 3.56, vat_kt: 112, ldr_dry_m: 1190, xw: [30,25,18], tw_max: 10, cap: 2, steep: true,  sp: false, min_fuel: false}
+
+- {id: AC21, type: "ATR 72-600",             span_m: 27.05, length_m: 27.17, fus_w_m: 2.57, vat_kt: 113, ldr_dry_m: 1010, xw: [30,25,15], tw_max: 15, cap: 2, steep: false, sp: false, min_fuel: false}
+- {id: AC22, type: "ATR 42-600",             span_m: 24.57, length_m: 22.67, fus_w_m: 2.57, vat_kt: 103, ldr_dry_m:  920, xw: [30,25,15], tw_max: 15, cap: 2, steep: false, sp: false, min_fuel: false}
+- {id: AC23, type: "De Havilland Dash 8-Q400", span_m: 28.42, length_m: 32.84, fus_w_m: 2.69, vat_kt: 118, ldr_dry_m: 1100, xw: [30,25,15], tw_max: 10, cap: 2, steep: true,  sp: false, min_fuel: false}
+- {id: AC24, type: "Saab 340B",              span_m: 21.44, length_m: 19.73, fus_w_m: 2.31, vat_kt:  98, ldr_dry_m:  830, xw: [25,20,14], tw_max: 10, cap: 2, steep: false, sp: false, min_fuel: false}
+
+# --- SINGLE-PILOT CERTIFIED (8) -------------------------------------------
+# Flight files with a captain and NO first officer. Flight CAP is hard-capped
+# at 2 regardless of avionics: CAT II/III requires two pilots.
+- {id: AC25, type: "Pilatus PC-12 NGX",      span_m: 16.28, length_m: 14.40, fus_w_m: 1.75, vat_kt:  85, ldr_dry_m:  680, xw: [20,17,12], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}
+- {id: AC26, type: "Cessna 208B Caravan",    span_m: 15.87, length_m: 12.67, fus_w_m: 1.63, vat_kt:  80, ldr_dry_m:  500, xw: [20,17,10], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}
+- {id: AC27, type: "Beechcraft King Air 350i", span_m: 17.65, length_m: 14.22, fus_w_m: 1.68, vat_kt: 103, ldr_dry_m:  950, xw: [22,18,12], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}
+- {id: AC28, type: "Cessna Citation CJ4",    span_m: 15.49, length_m: 16.26, fus_w_m: 1.60, vat_kt: 108, ldr_dry_m: 1130, xw: [24,20,14], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}
+- {id: AC29, type: "Daher TBM 960",          span_m: 12.82, length_m: 10.74, fus_w_m: 1.35, vat_kt:  85, ldr_dry_m:  770, xw: [20,17,12], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: true}
+- {id: AC30, type: "Cirrus Vision Jet SF50", span_m: 11.68, length_m:  9.42, fus_w_m: 1.60, vat_kt:  85, ldr_dry_m:  860, xw: [18,15,10], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}
+- {id: AC31, type: "Piper M600 SLS",         span_m: 13.11, length_m:  9.09, fus_w_m: 1.30, vat_kt:  82, ldr_dry_m:  590, xw: [19,16,11], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}
+- {id: AC32, type: "Cessna Citation M2",     span_m: 14.36, length_m: 12.98, fus_w_m: 1.45, vat_kt: 105, ldr_dry_m: 1040, xw: [22,18,13], tw_max: 10, cap: 2, steep: false, sp: true,  min_fuel: false}

@@ -1,0 +1,48 @@
+=============================================================================
+SETTINGS — set these in Abacus. DO NOT PASTE THIS BLOCK.
+  File format    PNG  (not JPG, not WebP — the renderer only reads .png)
+  Aspect ratio   16:9 landscape  (the card window is close to 16:9; a 3:2
+                 image still works but loses a little off the top and bottom)
+  Output size    1600 x 900 px or larger  (the card window is 55 x 32 mm for
+                 aircraft and 55 x 28 mm for pilots; 1600 px wide clears 300 dpi
+                 for both — bigger is always safe)
+  Save as        build/print/art/AC03.png   exact name, capital letters, lowercase .png
+  Then run       python3 src/checkart.py   to verify before printing
+=============================================================================
+PASTE EVERYTHING BELOW THIS LINE
+-----------------------------------------------------------------------------
+
+A colour press photograph of a Boeing 747-400F airliner on short final. Landscape, 16:9, filling the whole
+frame edge to edge.
+
+The aircraft:
+    * FOUR engines, two under each wing
+    * PARTIAL upper deck, a distinctive hump over the forward third only
+    * nose cargo door line visible on the freighter
+    * swept wing with no winglets
+    * landing gear extended, flaps and slats fully deployed, on short final
+    * three-quarter front view from slightly below, banking gently
+    * the aircraft centred and filling most of the frame, with clear space
+      at the top and bottom edges — the image is cropped slightly to fill the window
+    * livery of the fictional airline "FEDUP FREIGHT": white upper fuselage over a bare metal belly, very large two-tone
+      titles in deep purple and burnt orange, matching purple tail fin, NO CABIN
+      WINDOWS and a large forward cargo door outline
+    * clear pale sky, low warm afternoon light
+
+Reproduced by 1980s offset lithography: visible halftone dot pattern, slightly soft
+focus, muted and faded colours, a faint warm yellow cast as if the paper has aged,
+fine paper grain, very slight colour misregistration, limited period palette. No
+gradients, no gloss, no modern 3D rendering, no drop shadows, no lens flare.
+
+The frame holds the photograph only: no card, no border, no banner, no caption, no
+title bar, no statistics panel, no watermark.
+
+TEXT: the only lettering anywhere in the frame is the airline's own markings
+painted on the aircraft — the "FEDUP FREIGHT" titles along the fuselage and the
+emblem on the tail fin, both in the livery's own colours and correctly
+spelled. Nothing else: no caption, no title bar, no watermark, no border, no
+statistics, no lettering in the sky or along the edges of the image.
+
+ACCEPTANCE TEST — reject and regenerate unless the image shows four engines AND a partial forward hump only.
+Also reject if the fuselage titles are misspelled, read as anything other than
+"FEDUP FREIGHT", or if there is any lettering outside the aircraft itself.

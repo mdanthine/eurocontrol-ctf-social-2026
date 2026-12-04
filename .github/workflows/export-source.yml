@@ -1,0 +1,77 @@
+# Export source package: the game without a print set, for when the head count is not
+# known yet. The zip holds the code, data and card art, plus the briefing slides and the
+# runbook; the receiver runs ./run.sh, answers "How many people are playing?", and gets
+# the cards, stations, cheatsheet and answer key for that number.
+#
+# Runs by hand (Actions tab > "Export source package" > Run workflow) and by itself
+# whenever the game's files change on main, so the release always has the current one:
+#   https://github.com/<owner>/<repo>/releases/download/export/trans-american-209-source.zip
+name: Export source package
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "root/src/**"
+      - "root/data/**"
+      - "root/build/deck.json"
+      - "root/build/print/art/**"
+      - "root/briefing/**"
+      - "root/export/README.md"
+      - "root/run.sh"
+      - "root/run.bat"
+      - "root/setup-linux.sh"
+      - ".github/workflows/export-source.yml"
+
+permissions:
+  contents: write   # to publish the zip on the "export" release
+
+concurrency:
+  group: export-release   # shared with export.yml: one writer on the release at a time
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: System packages (PDF rendering, fonts, pandoc for the runbook)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 \
+            fonts-liberation fonts-liberation2 fonts-dejavu-core pandoc
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Python packages (the versions the deck was built and checked with)
+        run: pip install ortools==9.15.6755 pyyaml==6.0.3 weasyprint==70.0 pillow==12.3.0 pypdf==6.17.0
+
+      - name: Build the package (builds and checks the full game first; fails if any check fails)
+        run: python3 root/src/export.py --source-only
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trans-american-209-source
+          path: root/dist/*.zip
+          compression-level: 0      # already a zip
+          retention-days: 30
+
+      - name: Publish on the "export" release (main only)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="Game packages for TRANS AMERICAN 209, the social challenge of the 2026 EUROCONTROL Cyber CTF. (c) 2026 EUROCONTROL, CC BY 4.0. Last updated from ${GITHUB_SHA::7} on $(date -u '+%Y-%m-%d %H:%M') UTC.
+          - trans-american-209-source.zip: code, data, card art, briefing slides and runbook. Run ./run.sh in source/ and choose the number of players: it builds the cards, stations, cheatsheet and answer key for that head count.
+          - trans-american-209-<N>-players.zip: the same, plus the print set already built for N players in play/."
+          if ! gh release view export >/dev/null 2>&1; then
+            gh release create export --title "Game package" --notes "$notes" --target "$GITHUB_SHA"
+          else
+            gh release edit export --notes "$notes"
+          fi
+          gh release upload export root/dist/*.zip --clobber

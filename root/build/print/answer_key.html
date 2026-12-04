@@ -1,0 +1,98 @@
+<!doctype html><meta charset='utf-8'><title>ANSWER KEY</title><style>
+@page { size: A4 portrait; margin: 9mm 10.5mm; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; background:#e8e4d9; margin:0; padding:8mm; }
+.grid { display:flex; flex-wrap:wrap; gap:0; }
+.sheet { position:relative; display:block; width:195mm; height:270mm;
+         overflow:visible; background:#102840; box-sizing:border-box;
+         page-break-after:always; page-break-inside:avoid; break-inside:avoid; }
+.sheet:last-child { page-break-after:auto; }
+.cell { position:absolute; width:63mm; height:88mm; overflow:hidden; font-size:6.4pt; }
+/* CROP MARKS. Short solid lines in the white margin OUTSIDE the sheet, one in line with
+   every 63 x 88 mm trim edge. Nothing is drawn on the cards themselves. */
+.cut { position:absolute; z-index:9; }
+.cut.v { width:0; border-left:0.25mm solid #000; }
+.cut.h { height:0; border-top:0.25mm solid #000; }
+.cell > .card, .cell > .bk { display:flex; flex-direction:column; }
+@media print {
+  body { background:#fff; padding:0; margin:0; }
+  .grid { gap:0; }
+  .card { margin:0 !important; box-shadow:none; }
+}
+.card { width:63mm; height:88mm; box-sizing:border-box; background:#f4f0e4;
+        border:4mm solid #102840; display:flex; flex-direction:column;
+        page-break-inside:avoid; overflow:hidden; position:relative;
+        }
+.card.ac { border-color:#a83028; }
+.banner { flex:0 0 4.6mm; background:#a83028; color:#fff; font-weight:800; font-size:7.5pt;
+          letter-spacing:.14em; text-align:center; text-transform:uppercase;
+          line-height:4.6mm; }
+.card.ac .banner { background:#102840; }
+.num { position:absolute; top:.8mm; right:.8mm; width:5mm; height:5mm; border-radius:50%;
+       background:#fff; color:#111; font-weight:800; font-size:6.5pt; display:flex;
+       align-items:center; justify-content:center; border:.25mm solid #111; z-index:3; }
+.art { flex:0 0 31mm; min-height:0; overflow:hidden;
+       background-color:#cfc9b8; background-size:cover; background-position:center;
+       background-repeat:no-repeat; }
+.art.ph { display:flex; align-items:center; justify-content:center; color:#6a6250;
+          font-size:5.5pt; padding:1mm; }
+.art.ph div { text-align:center; line-height:1.5; }
+.name { flex:0 0 5.4mm; background:#e0a840; color:#111; font-weight:800; font-size:7.5pt;
+        text-align:center; line-height:5.4mm; white-space:nowrap; overflow:hidden;
+        padding:0 1mm; }
+.name.long { font-size:6pt; }
+.stats { flex:1 1 0; min-height:0; overflow:hidden; display:flex; }
+table.st { height:100%; }
+table.st { width:100%; border-collapse:collapse; font-size:6.4pt; table-layout:fixed; }
+table.st td { padding:1.0mm 1.6mm; border-bottom:.2pt solid #aaa; line-height:1.15;
+              overflow:hidden; text-overflow:ellipsis; }
+table.st tr:nth-child(odd) { background:#e7e2d2; }
+table.st td.k { width:56%; }
+table.st td.k i { font-style:normal; opacity:.62; }
+table.st td.v { text-align:right; font-weight:800; }
+.card.p .art { flex:0 0 31mm; background-position:center 22%; }
+.card.tagged table.st td { padding:.7mm 1.6mm; font-size:6pt; }
+table.st td.nw { white-space:nowrap; }
+span.nw { white-space:nowrap; }   /* a type rating is one word and must not break */
+.rt { font-size:5.4pt; font-weight:700; }
+.tags { position:absolute; left:0; right:0; bottom:0; background:#a83028; color:#fff; font-size:5pt; font-weight:800;
+        letter-spacing:.04em; text-transform:uppercase; padding:.6mm 1.4mm;
+        line-height:1.25; }
+.tags span { display:block; }
+.card.t1 .stats { padding-bottom:3.6mm; }
+.card.t2 .stats { padding-bottom:5.9mm; }
+.sign { width:190mm; border:4px solid #102840; margin-bottom:6mm; page-break-inside:avoid;
+        background:#fff; }
+.sign h1 { background:#102840; color:#fff; margin:0; padding:3mm; font-size:18pt; }
+.head { display:flex; gap:0; border-bottom:3px solid #102840; }
+.head div { flex:1; text-align:center; padding:3mm 1mm; border-right:1px solid #ccc; }
+.head .k { font-size:8pt; color:#555; letter-spacing:.08em; }
+.head .v { font-size:26pt; font-weight:900; line-height:1; white-space:nowrap; }
+.head .v .ad { font-size:8pt; font-weight:600; color:#777; margin-top:1.2mm;
+               white-space:normal; line-height:1.2; }
+.detail { display:flex; }
+.detail table { width:50%; border-collapse:collapse; font-size:9pt; }
+.detail td { padding:1.5mm 3mm; border-bottom:.4pt solid #ccc; }
+.detail td.v { text-align:right; font-weight:700; }
+.slot { background:#e0a840; text-align:center; font-weight:900; padding:2mm;
+        font-size:11pt; line-height:1.45; }
+.slot .caution { font-size:8.6pt; font-weight:700; display:inline-block; padding-top:.6mm; }
+.slot .unable { font-size:8.6pt; font-weight:700; color:#102840; }
+.chk { width:190mm; border:2px solid #111; margin-bottom:6mm; page-break-inside:avoid;
+       background:#fff; }
+.chk h2 { background:#111; color:#fff; margin:0; padding:2mm 3mm; font-size:13pt; }
+.chk table { width:100%; border-collapse:collapse; font-size:10pt; }
+.chk td { padding:1.32mm 3mm; border-bottom:.4pt solid #bbb; }
+.chk td.n { width:8mm; font-weight:800; }
+.chk td.box { width:16mm; text-align:center; border-left:1px solid #bbb; }
+.key table { border-collapse:collapse; font-size:9pt; width:100%; }
+.key td, .key th { border:1px solid #999; padding:1mm 2mm; }
+
+.key .n { font-weight:800; text-align:center; }
+.key .i { width:7mm; color:#777; text-align:right; }
+.key h2 { font-size:11pt; margin:4mm 0 1.5mm; color:#13263f; }
+.key h2.pb { page-break-before:always; }
+.key .lead { font-size:8.5pt; margin:0 0 3mm 0; }
+.key table { border-collapse:collapse; width:100%; font-size:8.5pt; }
+.key td, .key th { border-bottom:.4pt solid #bbb; padding:1.2mm 2mm; text-align:left; }
+.key th { background:#13263f; color:#fff; }
+</style><body><div class='key'><h1>ANSWER KEY &mdash; FACILITATORS ONLY</h1><p class='lead'>Badge numbers are the ones printed on the cards; they are scrambled on purpose. The runway ID (R01, R02&hellip;) is the internal runway number. Both tables list the same flights in the same order.</p><h2>1 &middot; IDs</h2><table><tr><th></th><th>Aircraft</th><th>Runway ID</th><th>Runway</th><th>Captain</th><th>First officer</th></tr><tr><td class='i'>1</td><td class='n'>A01</td><td class='n'>R04</td><td>KFOG 14</td><td class='n'>C03</td><td class='n'>F07</td></tr><tr><td class='i'>2</td><td class='n'>A02</td><td class='n'>R28</td><td>KKRM 16</td><td class='n'>C30</td><td class='n'>F08</td></tr><tr><td class='i'>3</td><td class='n'>A03</td><td class='n'>R25</td><td>KRUM 05</td><td class='n'>C17</td><td class='n'>&mdash;</td></tr><tr><td class='i'>4</td><td class='n'>A04</td><td class='n'>R22</td><td>KMHM 26</td><td class='n'>C31</td><td class='n'>&mdash;</td></tr><tr><td class='i'>5</td><td class='n'>A05</td><td class='n'>R07</td><td>KMGD 34</td><td class='n'>C24</td><td class='n'>F20</td></tr><tr><td class='i'>6</td><td class='n'>A06</td><td class='n'>R11</td><td>KOTT 20</td><td class='n'>C08</td><td class='n'>&mdash;</td></tr><tr><td class='i'>7</td><td class='n'>A07</td><td class='n'>R32</td><td>KBST 22</td><td class='n'>C11</td><td class='n'>F17</td></tr><tr><td class='i'>8</td><td class='n'>A08</td><td class='n'>R27</td><td>KKRM 22</td><td class='n'>C15</td><td class='n'>F24</td></tr><tr><td class='i'>9</td><td class='n'>A09</td><td class='n'>R23</td><td>KMHM 17</td><td class='n'>C01</td><td class='n'>F21</td></tr><tr><td class='i'>10</td><td class='n'>A10</td><td class='n'>R10</td><td>KOTT 31</td><td class='n'>C25</td><td class='n'>F15</td></tr><tr><td class='i'>11</td><td class='n'>A11</td><td class='n'>R30</td><td>KSTR 07</td><td class='n'>C13</td><td class='n'>F04</td></tr><tr><td class='i'>12</td><td class='n'>A12</td><td class='n'>R31</td><td>KBST 16</td><td class='n'>C29</td><td class='n'>&mdash;</td></tr><tr><td class='i'>13</td><td class='n'>A13</td><td class='n'>R19</td><td>KSHK 22</td><td class='n'>C12</td><td class='n'>F18</td></tr><tr><td class='i'>14</td><td class='n'>A14</td><td class='n'>R29</td><td>KSTR 15</td><td class='n'>C27</td><td class='n'>F19</td></tr><tr><td class='i'>15</td><td class='n'>A15</td><td class='n'>R08</td><td>KMGD 07</td><td class='n'>C09</td><td class='n'>F11</td></tr><tr><td class='i'>16</td><td class='n'>A16</td><td class='n'>R06</td><td>KMGD 04</td><td class='n'>C10</td><td class='n'>F05</td></tr><tr><td class='i'>17</td><td class='n'>A17</td><td class='n'>R01</td><td>KFOG 09L</td><td class='n'>C19</td><td class='n'>F03</td></tr><tr><td class='i'>18</td><td class='n'>A18</td><td class='n'>R15</td><td>KOVR 18</td><td class='n'>C20</td><td class='n'>F06</td></tr><tr><td class='i'>19</td><td class='n'>A19</td><td class='n'>R02</td><td>KFOG 09R</td><td class='n'>C02</td><td class='n'>F01</td></tr><tr><td class='i'>20</td><td class='n'>A20</td><td class='n'>R12</td><td>KDIK 26</td><td class='n'>C26</td><td class='n'>F13</td></tr><tr><td class='i'>21</td><td class='n'>A21</td><td class='n'>R14</td><td>KOVR 27R</td><td class='n'>C04</td><td class='n'>F14</td></tr><tr><td class='i'>22</td><td class='n'>A22</td><td class='n'>R18</td><td>KDIK 31</td><td class='n'>C18</td><td class='n'>&mdash;</td></tr><tr><td class='i'>23</td><td class='n'>A23</td><td class='n'>R16</td><td>KHAM 25</td><td class='n'>C21</td><td class='n'>F09</td></tr><tr><td class='i'>24</td><td class='n'>A24</td><td class='n'>R21</td><td>KJNY 22</td><td class='n'>C32</td><td class='n'>&mdash;</td></tr><tr><td class='i'>25</td><td class='n'>A25</td><td class='n'>R26</td><td>KRUM 09</td><td class='n'>C22</td><td class='n'>F23</td></tr><tr><td class='i'>26</td><td class='n'>A26</td><td class='n'>R05</td><td>KMGD 30</td><td class='n'>C16</td><td class='n'>F12</td></tr><tr><td class='i'>27</td><td class='n'>A27</td><td class='n'>R09</td><td>KOTT 28</td><td class='n'>C28</td><td class='n'>&mdash;</td></tr><tr><td class='i'>28</td><td class='n'>A28</td><td class='n'>R17</td><td>KHAM 30</td><td class='n'>C05</td><td class='n'>F16</td></tr><tr><td class='i'>29</td><td class='n'>A29</td><td class='n'>R20</td><td>KSHK 27</td><td class='n'>C07</td><td class='n'>F22</td></tr><tr><td class='i'>30</td><td class='n'>A30</td><td class='n'>R03</td><td>KFOG 04</td><td class='n'>C23</td><td class='n'>F02</td></tr><tr><td class='i'>31</td><td class='n'>A31</td><td class='n'>R24</td><td>KJNY 11</td><td class='n'>C06</td><td class='n'>&mdash;</td></tr><tr><td class='i'>32</td><td class='n'>A32</td><td class='n'>R13</td><td>KOVR 27L</td><td class='n'>C14</td><td class='n'>F10</td></tr></table><h2 class='pb'>2 &middot; Names</h2><table><tr><th></th><th>Aircraft</th><th>Runway</th><th>Captain</th><th>First officer</th></tr><tr><td class='i'>1</td><td>Boeing 767-300ER</td><td>Lake Fogbottom International &middot; runway 14</td><td>M. Shannon</td><td>M. Colemann</td></tr><tr><td class='i'>2</td><td>Bombardier CRJ200</td><td>Kramer County &middot; runway 16</td><td>V. Earhardt</td><td>G. Slugr</td></tr><tr><td class='i'>3</td><td>Piper M600 SLS</td><td>Rumack Regional &middot; runway 05</td><td>K. Scotte</td><td><i>single pilot</i></td></tr><tr><td class='i'>4</td><td>Cessna Citation M2</td><td>Mile High Municipal &middot; runway 26</td><td>L. Rutann</td><td><i>single pilot</i></td></tr><tr><td class='i'>5</td><td>Boeing 757-200</td><td>Macho Grande International &middot; runway 34</td><td>L. Murdock</td><td>C. Nifty</td></tr><tr><td class='i'>6</td><td>Beechcraft King Air 350i</td><td>Otto's Field &middot; runway 20</td><td>F. Markam</td><td><i>single pilot</i></td></tr><tr><td class='i'>7</td><td>ATR 72-600</td><td>Basta Bay &middot; runway 22</td><td>C. Dickinson</td><td>H. Hoovre</td></tr><tr><td class='i'>8</td><td>Airbus A321neo</td><td>Kramer County &middot; runway 22</td><td>N. Lindberg</td><td>A. Jazzz</td></tr><tr><td class='i'>9</td><td>De Havilland Dash 8-Q400</td><td>Mile High Municipal &middot; runway 17</td><td>D. Postt</td><td>J. Barbq</td></tr><tr><td class='i'>10</td><td>Saab 340B</td><td>Otto's Field &middot; runway 31</td><td>E. Hammen</td><td>K. Rumack</td></tr><tr><td class='i'>11</td><td>Airbus A310-300</td><td>Striker Field &middot; runway 07</td><td>J. Oveur</td><td>L. Kramer</td></tr><tr><td class='i'>12</td><td>Daher TBM 960</td><td>Basta Bay &middot; runway 16</td><td>M. Fossitt</td><td><i>single pilot</i></td></tr><tr><td class='i'>13</td><td>Embraer E190</td><td>Shanker Regional &middot; runway 22</td><td>S. Jamess</td><td>D. Goosebay</td></tr><tr><td class='i'>14</td><td>Embraer E195-E2</td><td>Striker Field &middot; runway 15</td><td>T. McCroskey</td><td>T. Hazzy</td></tr><tr><td class='i'>15</td><td>Boeing 737-900ER</td><td>Macho Grande International &middot; runway 07</td><td>R. Basta</td><td>V. Larocque</td></tr><tr><td class='i'>16</td><td>Boeing 737-700</td><td>Macho Grande International &middot; runway 04</td><td>G. Azores</td><td>P. Pigot</td></tr><tr><td class='i'>17</td><td>Airbus A380-800</td><td>Lake Fogbottom International &middot; runway 09L</td><td>F. Bullards</td><td>H. Toronto</td></tr><tr><td class='i'>18</td><td>Boeing 737-800</td><td>Oveur International &middot; runway 18</td><td>H. Auriole</td><td>W. Tacos</td></tr><tr><td class='i'>19</td><td>Boeing 747-400F</td><td>Lake Fogbottom International &middot; runway 09R</td><td>C. Gimli</td><td>J. Blufford</td></tr><tr><td class='i'>20</td><td>ATR 42-600</td><td>Dickinson Municipal &middot; runway 26</td><td>C. Battin</td><td>M. Pudye</td></tr><tr><td class='i'>21</td><td>Airbus A350-900</td><td>Oveur International &middot; runway 27R</td><td>A. Hudson</td><td>N. Sintess</td></tr><tr><td class='i'>22</td><td>Pilatus PC-12 NGX</td><td>Dickinson Municipal &middot; runway 31</td><td>H. Browne</td><td><i>single pilot</i></td></tr><tr><td class='i'>23</td><td>Airbus A320-200</td><td>Hamm Field &middot; runway 25</td><td>P. Keflavik</td><td>E. Vixen</td></tr><tr><td class='i'>24</td><td>Cessna 208B Caravan</td><td>Johnny's Landing &middot; runway 22</td><td>G. Johnsson</td><td><i>single pilot</i></td></tr><tr><td class='i'>25</td><td>Avro RJ85</td><td>Rumack Regional &middot; runway 09</td><td>A. Wideroy</td><td>L. Itawt</td></tr><tr><td class='i'>26</td><td>Boeing 777-300ER</td><td>Macho Grande International &middot; runway 30</td><td>E. Jakarta</td><td>R. Mutch</td></tr><tr><td class='i'>27</td><td>Cessna Citation CJ4</td><td>Otto's Field &middot; runway 28</td><td>N. Quimbie</td><td><i>single pilot</i></td></tr><tr><td class='i'>28</td><td>Bombardier CRJ900</td><td>Hamm Field &middot; runway 30</td><td>W. Striker</td><td>F. Jemisson</td></tr><tr><td class='i'>29</td><td>Airbus A319</td><td>Shanker Regional &middot; runway 27</td><td>K. Changi</td><td>B. Yeger</td></tr><tr><td class='i'>30</td><td>Boeing 787-9</td><td>Lake Fogbottom International &middot; runway 04</td><td>B. Andersonn</td><td>K. Warnerr</td></tr><tr><td class='i'>31</td><td>Cirrus Vision Jet SF50</td><td>Johnny's Landing &middot; runway 11</td><td>K. Mockk</td><td><i>single pilot</i></td></tr><tr><td class='i'>32</td><td>Airbus A330-300</td><td>Oveur International &middot; runway 27L</td><td>D. Cochrane</td><td>S. Petersonn</td></tr></table></div></body>

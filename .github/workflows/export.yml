@@ -1,0 +1,77 @@
+# Export game package: builds the shareable zip for TRANS AMERICAN 209 on GitHub.
+#
+# Actions tab > "Export game package" > Run workflow > choose the number of players.
+# The zip (everything to play, plus the code and data to rebuild or modify the game) is
+# attached to this run as an artifact, and runs from main also publish it on the
+# "export" release, at a stable link:
+#   https://github.com/<owner>/<repo>/releases/download/export/trans-american-209-120-players.zip
+name: Export game package
+
+on:
+  workflow_dispatch:
+    inputs:
+      players:
+        description: "Number of players the printable PDFs are built for (12-120; more leaves spares)"
+        required: true
+        default: "120"
+
+permissions:
+  contents: write   # to publish the zip on the "export" release
+
+concurrency:
+  group: export-release   # shared with export-source.yml: one writer on the release at a time
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PLAYERS: ${{ inputs.players }}
+    steps:
+      - name: Check the number of players
+        run: |
+          case "$PLAYERS" in
+            ''|*[!0-9]*) echo "::error::Players must be a whole number, not '$PLAYERS'"; exit 1 ;;
+          esac
+          if [ "$PLAYERS" -lt 12 ]; then echo "::error::The smallest game is 12 players"; exit 1; fi
+
+      - uses: actions/checkout@v4
+
+      - name: System packages (PDF rendering, fonts, pandoc for the runbook)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 \
+            fonts-liberation fonts-liberation2 fonts-dejavu-core pandoc
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Python packages (the versions the deck was built and checked with)
+        run: pip install ortools==9.15.6755 pyyaml==6.0.3 weasyprint==70.0 pillow==12.3.0 pypdf==6.17.0
+
+      - name: Build the package (runs every print check; fails if any fails)
+        run: python3 root/src/export.py --players "$PLAYERS"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trans-american-209-${{ env.PLAYERS }}-players
+          path: root/dist/*.zip
+          compression-level: 0      # already a zip
+          retention-days: 30
+
+      - name: Publish on the "export" release (main only)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="Game packages for TRANS AMERICAN 209, the social challenge of the 2026 EUROCONTROL Cyber CTF. (c) 2026 EUROCONTROL, CC BY 4.0. Last updated from ${GITHUB_SHA::7} on $(date -u '+%Y-%m-%d %H:%M') UTC.
+          - trans-american-209-source.zip: code, data, card art, briefing slides and runbook. Run ./run.sh in source/ and choose the number of players: it builds the cards, stations, cheatsheet and answer key for that head count.
+          - trans-american-209-<N>-players.zip: the same, plus the print set already built for N players in play/."
+          if ! gh release view export >/dev/null 2>&1; then
+            gh release create export --title "Game package" --notes "$notes" --target "$GITHUB_SHA"
+          else
+            gh release edit export --notes "$notes"
+          fi
+          gh release upload export root/dist/*.zip --clobber

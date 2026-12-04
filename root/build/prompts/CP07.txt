@@ -1,0 +1,50 @@
+=============================================================================
+SETTINGS — set these in Abacus. DO NOT PASTE THIS BLOCK.
+  File format    PNG  (not JPG, not WebP — the renderer only reads .png)
+  Aspect ratio   16:9 landscape  (the card window is close to 16:9; a 3:2
+                 image still works but loses a little off the top and bottom)
+  Output size    1600 x 900 px or larger  (the card window is 55 x 32 mm for
+                 aircraft and 55 x 28 mm for pilots; 1600 px wide clears 300 dpi
+                 for both — bigger is always safe)
+  Save as        build/print/art/CP07.png   exact name, capital letters, lowercase .png
+  Then run       python3 src/checkart.py   to verify before printing
+=============================================================================
+PASTE EVERYTHING BELOW THIS LINE
+-----------------------------------------------------------------------------
+
+A colour press photograph of an airline captain, a man of about 52, at the controls in the left seat of an airliner cockpit. Landscape, 16:9, filling the whole
+frame edge to edge.
+
+The subject: a Middle Eastern man, olive skin, aged 52, tall and angular build, a long face with deep laugh lines, curly brown hair cut short, a thick moustache,
+    no glasses. A fictional airline captain of the early 1980s: four gold stripes on navy
+    shoulder boards, white shirt, black tie, peaked uniform cap with gold braid on the peak worn squarely on the
+    head, sunglasses folded in the breast pocket.
+    An invented person, not resembling any real individual.
+
+The cockpit of an early-1980s airliner:
+    * the subject occupies the LEFT-HAND seat
+    * the control yoke directly in front of the subject
+    * the main instrument panel and glareshield beyond the yoke, carrying
+      round analogue dial instruments and two small early CRT screens
+    * the centre pedestal with the thrust levers and radio panels on the
+      subject's RIGHT, between the two seats
+    * the cockpit side window immediately on the subject's LEFT
+    * the overhead panel of switches and circuit breakers above and slightly
+      behind the head
+    * dim green panel light with deep shadows
+
+Camera: straight on from directly in front, level with the subject's eyes. head and chest, one hand on the yoke in the lower part of the frame.
+    The ENTIRE peaked cap is visible with clear space above it — the top of
+    the cap sits about one fifth of the way down from the top edge of the
+    frame. Nothing important in the bottom fifth, which is cropped on the card.
+
+Reproduced by 1980s offset lithography: visible halftone dot pattern, slightly soft
+focus, muted and faded colours, a faint warm yellow cast as if the paper has aged,
+fine paper grain, very slight colour misregistration, limited period palette. No
+gradients, no gloss, no modern 3D rendering, no drop shadows, no lens flare.
+
+The frame holds the photograph only: no card, no border, no banner, no caption, no
+title bar, no statistics panel, no watermark.
+
+ABSOLUTELY NO TEXT, NUMBERS, LOGOS OR CAPTIONS ANYWHERE IN THE FRAME.
+A small plain cap badge is fine; no readable lettering of any kind.

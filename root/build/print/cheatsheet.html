@@ -1,0 +1,185 @@
+<!doctype html><meta charset='utf-8'><title>Cheatsheet</title><style>
+@page { size: A4 portrait; margin: 9mm 10.5mm; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; background:#e8e4d9; margin:0; padding:8mm; }
+.grid { display:flex; flex-wrap:wrap; gap:0; }
+.sheet { position:relative; display:block; width:195mm; height:270mm;
+         overflow:visible; background:#102840; box-sizing:border-box;
+         page-break-after:always; page-break-inside:avoid; break-inside:avoid; }
+.sheet:last-child { page-break-after:auto; }
+.cell { position:absolute; width:63mm; height:88mm; overflow:hidden; font-size:6.4pt; }
+/* CROP MARKS. Short solid lines in the white margin OUTSIDE the sheet, one in line with
+   every 63 x 88 mm trim edge. Nothing is drawn on the cards themselves. */
+.cut { position:absolute; z-index:9; }
+.cut.v { width:0; border-left:0.25mm solid #000; }
+.cut.h { height:0; border-top:0.25mm solid #000; }
+.cell > .card, .cell > .bk { display:flex; flex-direction:column; }
+@media print {
+  body { background:#fff; padding:0; margin:0; }
+  .grid { gap:0; }
+  .card { margin:0 !important; box-shadow:none; }
+}
+.card { width:63mm; height:88mm; box-sizing:border-box; background:#f4f0e4;
+        border:4mm solid #102840; display:flex; flex-direction:column;
+        page-break-inside:avoid; overflow:hidden; position:relative;
+        }
+.card.ac { border-color:#a83028; }
+.banner { flex:0 0 4.6mm; background:#a83028; color:#fff; font-weight:800; font-size:7.5pt;
+          letter-spacing:.14em; text-align:center; text-transform:uppercase;
+          line-height:4.6mm; }
+.card.ac .banner { background:#102840; }
+.num { position:absolute; top:.8mm; right:.8mm; width:5mm; height:5mm; border-radius:50%;
+       background:#fff; color:#111; font-weight:800; font-size:6.5pt; display:flex;
+       align-items:center; justify-content:center; border:.25mm solid #111; z-index:3; }
+.art { flex:0 0 31mm; min-height:0; overflow:hidden;
+       background-color:#cfc9b8; background-size:cover; background-position:center;
+       background-repeat:no-repeat; }
+.art.ph { display:flex; align-items:center; justify-content:center; color:#6a6250;
+          font-size:5.5pt; padding:1mm; }
+.art.ph div { text-align:center; line-height:1.5; }
+.name { flex:0 0 5.4mm; background:#e0a840; color:#111; font-weight:800; font-size:7.5pt;
+        text-align:center; line-height:5.4mm; white-space:nowrap; overflow:hidden;
+        padding:0 1mm; }
+.name.long { font-size:6pt; }
+.stats { flex:1 1 0; min-height:0; overflow:hidden; display:flex; }
+table.st { height:100%; }
+table.st { width:100%; border-collapse:collapse; font-size:6.4pt; table-layout:fixed; }
+table.st td { padding:1.0mm 1.6mm; border-bottom:.2pt solid #aaa; line-height:1.15;
+              overflow:hidden; text-overflow:ellipsis; }
+table.st tr:nth-child(odd) { background:#e7e2d2; }
+table.st td.k { width:56%; }
+table.st td.k i { font-style:normal; opacity:.62; }
+table.st td.v { text-align:right; font-weight:800; }
+.card.p .art { flex:0 0 31mm; background-position:center 22%; }
+.card.tagged table.st td { padding:.7mm 1.6mm; font-size:6pt; }
+table.st td.nw { white-space:nowrap; }
+span.nw { white-space:nowrap; }   /* a type rating is one word and must not break */
+.rt { font-size:5.4pt; font-weight:700; }
+.tags { position:absolute; left:0; right:0; bottom:0; background:#a83028; color:#fff; font-size:5pt; font-weight:800;
+        letter-spacing:.04em; text-transform:uppercase; padding:.6mm 1.4mm;
+        line-height:1.25; }
+.tags span { display:block; }
+.card.t1 .stats { padding-bottom:3.6mm; }
+.card.t2 .stats { padding-bottom:5.9mm; }
+.sign { width:190mm; border:4px solid #102840; margin-bottom:6mm; page-break-inside:avoid;
+        background:#fff; }
+.sign h1 { background:#102840; color:#fff; margin:0; padding:3mm; font-size:18pt; }
+.head { display:flex; gap:0; border-bottom:3px solid #102840; }
+.head div { flex:1; text-align:center; padding:3mm 1mm; border-right:1px solid #ccc; }
+.head .k { font-size:8pt; color:#555; letter-spacing:.08em; }
+.head .v { font-size:26pt; font-weight:900; line-height:1; white-space:nowrap; }
+.head .v .ad { font-size:8pt; font-weight:600; color:#777; margin-top:1.2mm;
+               white-space:normal; line-height:1.2; }
+.detail { display:flex; }
+.detail table { width:50%; border-collapse:collapse; font-size:9pt; }
+.detail td { padding:1.5mm 3mm; border-bottom:.4pt solid #ccc; }
+.detail td.v { text-align:right; font-weight:700; }
+.slot { background:#e0a840; text-align:center; font-weight:900; padding:2mm;
+        font-size:11pt; line-height:1.45; }
+.slot .caution { font-size:8.6pt; font-weight:700; display:inline-block; padding-top:.6mm; }
+.slot .unable { font-size:8.6pt; font-weight:700; color:#102840; }
+.chk { width:190mm; border:2px solid #111; margin-bottom:6mm; page-break-inside:avoid;
+       background:#fff; }
+.chk h2 { background:#111; color:#fff; margin:0; padding:2mm 3mm; font-size:13pt; }
+.chk table { width:100%; border-collapse:collapse; font-size:10pt; }
+.chk td { padding:1.32mm 3mm; border-bottom:.4pt solid #bbb; }
+.chk td.n { width:8mm; font-weight:800; }
+.chk td.box { width:16mm; text-align:center; border-left:1px solid #bbb; }
+.key table { border-collapse:collapse; font-size:9pt; width:100%; }
+.key td, .key th { border:1px solid #999; padding:1mm 2mm; }
+
+@page { size: A4 portrait; margin: 9mm; }
+.cs { width:192mm; font-size:6.9pt; line-height:1.17; color:#1a1a1a; }
+.cs .hd { display:flex; align-items:center; background:#102840; color:#e0a840;
+          padding:2.5mm 4mm; margin-bottom:2.5mm; }
+.cs .hd .medal { width:19mm; height:19mm; flex:0 0 19mm; margin-right:4mm;
+                 background-size:contain; background-position:center;
+                 background-repeat:no-repeat; }
+.cs .hd h1 { margin:0; font-size:15pt; letter-spacing:.06em; }
+.cs .hd .sub { font-size:7.5pt; letter-spacing:.22em; color:#fff; margin-top:1mm; }
+.cs .task { background:#e0a840; padding:2.2mm 3mm 2mm; margin-bottom:2.2mm; }
+.cs .tl { font-size:10pt; font-weight:800; letter-spacing:.16em; color:#102840;
+          margin-bottom:1.2mm; }
+.cs .tb { font-size:8.2pt; line-height:1.32; margin-bottom:1.8mm; }
+.cs .tw { font-size:8pt; font-weight:700; font-style:italic;
+          margin-top:1.8mm; text-align:center; }
+.cs .steps { display:flex; gap:3mm; }
+.cs .st { flex:1 1 0; font-size:7.0pt; line-height:1.28; background:rgba(255,255,255,.45);
+          padding:1.8mm 2mm; position:relative; }
+.cs .st span { display:inline-block; width:4.4mm; height:4.4mm; border-radius:50%;
+               background:#102840; color:#e0a840; font-weight:800; text-align:center;
+               line-height:4.4mm; margin-right:1.4mm; font-size:6.6pt; }
+.cs .note { font-size:6.6pt; line-height:1.25; margin-top:1mm; opacity:.85; }
+.cs .cols { display:flex; gap:3mm; margin-bottom:1.2mm; }
+.cs .col { flex:1 1 0; }
+.cs h2 { background:#a83028; color:#fff; font-size:7.8pt; margin:0 0 1.1mm 0;
+         padding:.8mm 2mm; letter-spacing:.12em; text-transform:uppercase; }
+.cs table { width:100%; border-collapse:collapse; }
+.cs td { padding:0.62mm 1.3mm; border-bottom:.2pt solid #bbb; vertical-align:top; }
+.cs .gl td.t { width:16mm; }
+.cs .sw td.t { width:19mm; }
+.cs .wide { flex:1.9 1 0; }
+.cs td.t { width:23mm; font-weight:800; color:#102840; }
+.cs tr:nth-child(odd) { background:#efeadb; }
+.cs ol { margin:0; padding-left:4.5mm; }
+.cs ol li { margin-bottom:1.1mm; }
+.cs .box { border:.4mm solid #102840; padding:2mm; margin-bottom:3mm; }
+.cs .metar { font-family:monospace; font-size:6.1pt; background:#102840; color:#fff;
+             padding:1mm 2mm; margin-bottom:1mm; }
+.cs .ft { margin-top:3mm; background:#102840; color:#fff; padding:2mm 4mm; font-size:6.8pt; }
+.cs .ft b { color:#e0a840; }
+.cs .warn { color:#a83028; font-weight:800; }
+</style><body><div class='cs'>
+<div class='hd'><div class='medal' style="background-image:url('art/BACK.png')"></div><div><h1>AVIATION CTF 2026</h1>
+<div class='sub'>EATM-CERT &nbsp;&middot;&nbsp; CREW CHEATSHEET</div></div></div>
+
+<div class='task'>
+<div class='tl'>YOUR TASK</div>
+<div class='tb'><b>Traffic situation.</b> Thirty-two aircraft are airborne, and every
+one of them has to be brought down <b>safely</b>. Several runways can legally take more
+than one of them &mdash; but only one arrangement lands all thirty-two. Your job is to
+work with the room and find it.</div>
+<div class='steps'>
+<div class='st'><span>1</span><b>Crew up.</b> A flight is one aircraft, one runway, one
+captain, one first officer. Eight aircraft are single pilot: captain only, no first
+officer. <b>Every</b> pilot on board must hold the type rating printed on the aircraft
+card.</div>
+<div class='st'><span>2</span><b>Find a runway and ask.</b> Every runway sign carries
+LDA, CODE, RFFS, CAP and MAX CAT in large type. Ask the <b>runway operator</b> whether
+you are safe to land there, and work through the acceptance checklist with them, item by
+item. All items checked: <b>CLEARED TO LAND</b>. Otherwise <b>UNABLE</b>, and ask which
+item failed.</div>
+<div class='st'><span>3</span><b>Be ready to move.</b> A runway you fit may be the only
+one another aircraft can use, and the same goes for pilots. If another flight cannot land safely, they may
+need your runway &mdash; but you have to land safely too. Talk to each other.</div>
+</div></div>
+
+<h2>What the words mean</h2>
+<div class='cols gl'><div class='col'><table><tr><td class='t'>LDA</td><td><b>Landing Distance Available.</b> The usable length of runway, in metres, printed in large type on every runway sign.</td></tr><tr><td class='t'>Landing distance</td><td>What the aircraft needs against the LDA. Three figures per type: dry / wet / contaminated.</td></tr><tr><td class='t'>DRY / WET / CONTAM</td><td>Reported surface state. <b>Contaminated</b> = snow, slush or ice. Wet adds about 15% to the distance required, contaminated about 40%. Both reduce the crosswind limit.</td></tr><tr><td class='t'>CODE<br>e.g. <b>C&ndash;F</b></td><td>The range of ICAO code letters (set by wingspan) this runway accepts. <b>Your card already shows your letter. You do not calculate it.</b> Your letter must fall inside the range: above it you are too wide, below it the runway has a minimum code letter and is reserved for larger aircraft.</td></tr><tr><td class='t'>RFFS 1&ndash;10</td><td><b>Rescue and Fire Fighting Service</b> &mdash; the fire cover an aerodrome keeps on station. Set by aircraft length and fuselage width. The aerodrome's category must meet or exceed the aircraft's.</td></tr><tr><td class='t'>Approach cat A&ndash;D</td><td><b>Approach category</b>, a speed band set by V<sub>AT</sub>: <b>A</b> under 91 kt, <b>B</b> 91&ndash;120, <b>C</b> 121&ndash;140, <b>D</b> 141&ndash;165. Every approach publishes the fastest category it accepts.</td></tr><tr><td class='t'>V<sub>AT</sub></td><td><b>Velocity AT threshold</b> &mdash; the speed the aircraft crosses the threshold at 50 ft, 1.3 &times; its landing stall speed. Printed on the aircraft card beside the approach category it produces.</td></tr></table></div><div class='col'><table><tr><td class='t'>CAP 0&ndash;4</td><td><b>Approach CAPability</b> &mdash; how poor the weather may be before this aircraft, runway or pilot can no longer land. The flight is limited by the <b>lowest</b> of aircraft, runway, captain and first officer.</td></tr><tr><td class='t'>CAT I / II / IIIB</td><td><b>Category</b> of precision approach, each needing better equipment and training than the last. They are the rungs of the CAP ladder below.</td></tr><tr><td class='t'>DH</td><td><b>Decision Height.</b> The height at which the crew must either see the runway or go around. CAT IIIB has none &mdash; the autopilot lands.</td></tr><tr><td class='t'>RVR</td><td><b>Runway Visual Range.</b> How far along the runway a pilot can see, measured at the runway itself. Replaces general visibility in bad weather, and it is RVR that decides a low-visibility approach.</td></tr><tr><td class='t'>METAR</td><td><b>Aerodrome routine meteorological report</b> &mdash; the standard hourly weather report, in a worldwide code. Every runway sign carries one.</td></tr><tr><td class='t'>QNH</td><td>The pressure setting that makes the altimeter read height above sea level. In the report as <b>Q</b> followed by four digits, in hectopascals.</td></tr><tr><td class='t'>kt</td><td><b>Knots</b> &mdash; nautical miles per hour. One knot is about 1.85 km/h.</td></tr><tr><td class='t'>Crosswind</td><td>The component of the wind across the runway, resolved on each sign. Type limits reduce on wet and contaminated surfaces.</td></tr></table></div><div class='col'><table><tr><td class='t'>Tailwind</td><td>The component of the wind from behind. It raises groundspeed at touchdown, so most types are certified to 10 or 15 kt only, and it adds to the landing distance required.</td></tr><tr><td class='t'>Type rating</td><td>The licence endorsement that lets a pilot fly an aircraft. Issued per <b>family</b>, not per model: the aircraft card prints its family (B737NG, E-JET, A320) and every pilot aboard must list that word.</td></tr><tr><td class='t'>LOW EXP</td><td><b>Low experience</b> &mdash; under 100 hours on type. Barred from runways requiring CAP 3 or above.</td></tr><tr><td class='t'>Aerodrome cat</td><td><b>Aerodrome category</b> (EASA). <b>A</b>: nothing required. <b>B</b>: every pilot on board must be briefed on that specific aerodrome.</td></tr><tr><td class='t'>Steep approach</td><td>A path steeper than the normal 3&deg;. Needs an approved aircraft and trained pilots.</td></tr><tr><td class='t'>NO ALTERNATE</td><td>No alternate aerodrome to divert to, so this flight requires one CAP level in hand above the runway requirement. (ICAO reserves MINIMUM FUEL for a different thing &mdash; a fuel state needing priority &mdash; so this tag does not use it.)</td></tr><tr><td class='t'>Slot</td><td>One aircraft per runway &mdash; declared capacity after the diversion.</td></tr></table></div></div>
+
+<div class='cols'>
+<div class='col'><h2>The approach capability ladder</h2><table><tr><td class='t'>CAP 0</td><td><b>Visual only</b> &mdash; cloud 1,500 ft, vis 5 km</td></tr><tr><td class='t'>CAP 1</td><td><b>Non-precision</b> &mdash; cloud 400 ft, RVR 1,500 m</td></tr><tr><td class='t'>CAP 2</td><td><b>CAT I</b> &mdash; decision height 200 ft, RVR 550 m</td></tr><tr><td class='t'>CAP 3</td><td><b>CAT II</b> &mdash; decision height 100 ft, RVR 300 m</td></tr><tr><td class='t'>CAP 4</td><td><b>CAT IIIB</b> &mdash; no decision height, RVR 75 m</td></tr></table>
+<div class='note'>Four cards carry a CAP: <b>aircraft, runway, captain, first
+officer</b>. The flight does what the <b>lowest</b> can do, and it must reach the
+REQUIRED CAP the weather sets.</div></div>
+
+<div class='col wide'><h2>How to read a METAR</h2>
+<div class='metar'>METAR KSHK 231250Z 31021KT 0500 R22/0450 +DZ BKN001 12/12 Q1004</div>
+<div class='cols' style='margin-bottom:0'>
+<div class='col'><table>
+<tr><td class='t'>KSHK</td><td>the aerodrome's four-letter ICAO code</td></tr>
+<tr><td class='t'>231250Z</td><td>23rd at 12:50 UTC (<b>Z</b> = Zulu = UTC)</td></tr>
+<tr><td class='t'>31021KT</td><td>wind from 310&deg;, 21 <b>kt</b> (knots)</td></tr>
+<tr><td class='t'>0500</td><td>visibility 500 m. <b>9999</b> = 10 km or more</td></tr>
+<tr><td class='t'>R22/0450</td><td><b>R</b>unway 22, <b>RVR</b> 450 m</td></tr>
+</table></div>
+<div class='col'><table>
+<tr><td class='t'>+DZ</td><td><b>D</b>ri<b>Z</b>zle, <b>+</b> = heavy &rarr; wet surface</td></tr>
+<tr><td class='t'>BKN001</td><td><b>BKN</b> broken cloud, base 100 ft (add two noughts)</td></tr>
+<tr><td class='t'>12/12</td><td>temperature 12&deg;C / dewpoint 12&deg;C. <b>M</b> = minus</td></tr>
+<tr><td class='t'>Q1004</td><td><b>QNH</b> 1004 hPa, the altimeter setting</td></tr>
+<tr><td class='t'>also</td><td><b>FEW SCT OVC VV</b> cloud, <b>CAVOK NSC</b> clear &middot; <b>FG</b> fog
+    <b>BR</b> mist <b>HZ</b> haze <b>RA</b> rain <b>SN</b> snow</td></tr>
+</table></div></div>
+</div>
+</div>
+</div></body>

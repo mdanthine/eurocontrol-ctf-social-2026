@@ -1,0 +1,215 @@
+<!doctype html><meta charset='utf-8'><title>Cheatsheet</title><style>
+@page { size: A4 portrait; margin: 9mm 10.5mm; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; background:#e8e4d9; margin:0; padding:8mm; }
+.grid { display:flex; flex-wrap:wrap; gap:0; }
+.sheet { position:relative; display:block; width:195mm; height:270mm;
+         overflow:visible; background:#102840; box-sizing:border-box;
+         page-break-after:always; page-break-inside:avoid; break-inside:avoid; }
+.sheet:last-child { page-break-after:auto; }
+.cell { position:absolute; width:63mm; height:88mm; overflow:hidden; font-size:6.4pt; }
+/* CROP MARKS. Short solid lines in the white margin OUTSIDE the sheet, one in line with
+   every 63 x 88 mm trim edge. Nothing is drawn on the cards themselves. */
+.cut { position:absolute; z-index:9; }
+.cut.v { width:0; border-left:0.25mm solid #000; }
+.cut.h { height:0; border-top:0.25mm solid #000; }
+.cell > .card, .cell > .bk { display:flex; flex-direction:column; }
+@media print {
+  body { background:#fff; padding:0; margin:0; }
+  .grid { gap:0; }
+  .card { margin:0 !important; box-shadow:none; }
+}
+.card { width:63mm; height:88mm; box-sizing:border-box; background:#f4f0e4;
+        border:4mm solid #102840; display:flex; flex-direction:column;
+        page-break-inside:avoid; overflow:hidden; position:relative;
+        }
+.card.ac { border-color:#a83028; }
+.banner { flex:0 0 4.6mm; background:#a83028; color:#fff; font-weight:800; font-size:7.5pt;
+          letter-spacing:.14em; text-align:center; text-transform:uppercase;
+          line-height:4.6mm; }
+.card.ac .banner { background:#102840; }
+.num { position:absolute; top:.8mm; right:.8mm; width:5mm; height:5mm; border-radius:50%;
+       background:#fff; color:#111; font-weight:800; font-size:6.5pt; display:flex;
+       align-items:center; justify-content:center; border:.25mm solid #111; z-index:3; }
+.art { flex:0 0 31mm; min-height:0; overflow:hidden;
+       background-color:#cfc9b8; background-size:cover; background-position:center;
+       background-repeat:no-repeat; }
+.art.ph { display:flex; align-items:center; justify-content:center; color:#6a6250;
+          font-size:5.5pt; padding:1mm; }
+.art.ph div { text-align:center; line-height:1.5; }
+.name { flex:0 0 5.4mm; background:#e0a840; color:#111; font-weight:800; font-size:7.5pt;
+        text-align:center; line-height:5.4mm; white-space:nowrap; overflow:hidden;
+        padding:0 1mm; }
+.name.long { font-size:6pt; }
+.stats { flex:1 1 0; min-height:0; overflow:hidden; display:flex; }
+table.st { height:100%; }
+table.st { width:100%; border-collapse:collapse; font-size:6.4pt; table-layout:fixed; }
+table.st td { padding:1.0mm 1.6mm; border-bottom:.2pt solid #aaa; line-height:1.15;
+              overflow:hidden; text-overflow:ellipsis; }
+table.st tr:nth-child(odd) { background:#e7e2d2; }
+table.st td.k { width:56%; }
+table.st td.k i { font-style:normal; opacity:.62; }
+table.st td.v { text-align:right; font-weight:800; }
+.card.p .art { flex:0 0 31mm; background-position:center 22%; }
+.card.tagged table.st td { padding:.7mm 1.6mm; font-size:6pt; }
+table.st td.nw { white-space:nowrap; }
+span.nw { white-space:nowrap; }   /* a type rating is one word and must not break */
+.rt { font-size:5.4pt; font-weight:700; }
+.tags { position:absolute; left:0; right:0; bottom:0; background:#a83028; color:#fff; font-size:5pt; font-weight:800;
+        letter-spacing:.04em; text-transform:uppercase; padding:.6mm 1.4mm;
+        line-height:1.25; }
+.tags span { display:block; }
+.card.t1 .stats { padding-bottom:3.6mm; }
+.card.t2 .stats { padding-bottom:5.9mm; }
+.sign { width:190mm; border:4px solid #102840; margin-bottom:6mm; page-break-inside:avoid;
+        background:#fff; }
+.sign h1 { background:#102840; color:#fff; margin:0; padding:3mm; font-size:18pt; }
+.head { display:flex; gap:0; border-bottom:3px solid #102840; }
+.head div { flex:1; text-align:center; padding:3mm 1mm; border-right:1px solid #ccc; }
+.head .k { font-size:8pt; color:#555; letter-spacing:.08em; }
+.head .v { font-size:26pt; font-weight:900; line-height:1; white-space:nowrap; }
+.head .v .ad { font-size:8pt; font-weight:600; color:#777; margin-top:1.2mm;
+               white-space:normal; line-height:1.2; }
+.detail { display:flex; }
+.detail table { width:50%; border-collapse:collapse; font-size:9pt; }
+.detail td { padding:1.5mm 3mm; border-bottom:.4pt solid #ccc; }
+.detail td.v { text-align:right; font-weight:700; }
+.slot { background:#e0a840; text-align:center; font-weight:900; padding:2mm;
+        font-size:11pt; line-height:1.45; }
+.slot .caution { font-size:8.6pt; font-weight:700; display:inline-block; padding-top:.6mm; }
+.slot .unable { font-size:8.6pt; font-weight:700; color:#102840; }
+.chk { width:190mm; border:2px solid #111; margin-bottom:6mm; page-break-inside:avoid;
+       background:#fff; }
+.chk h2 { background:#111; color:#fff; margin:0; padding:2mm 3mm; font-size:13pt; }
+.chk table { width:100%; border-collapse:collapse; font-size:10pt; }
+.chk td { padding:1.32mm 3mm; border-bottom:.4pt solid #bbb; }
+.chk td.n { width:8mm; font-weight:800; }
+.chk td.box { width:16mm; text-align:center; border-left:1px solid #bbb; }
+.key table { border-collapse:collapse; font-size:9pt; width:100%; }
+.key td, .key th { border:1px solid #999; padding:1mm 2mm; }
+
+@page { size: A4 portrait; margin: 9mm; }
+.cs2 { width:192mm; font-size:8.3pt; line-height:1.24; color:#1a1a1a; }
+.cs2 .hd { display:flex; align-items:center; background:#102840; color:#e0a840;
+           padding:2mm 3.5mm; margin-bottom:2mm; }
+.cs2 .hd .medal { width:15mm; height:15mm; flex:0 0 15mm; margin-right:3.5mm;
+                  background-size:contain; background-position:center; background-repeat:no-repeat; }
+.cs2 .hd h1 { margin:0; font-size:13pt; letter-spacing:.05em; }
+.cs2 .hd .sub { color:#fff; font-size:8.5pt; margin-top:.8mm; }
+.cs2 .flight { display:flex; align-items:center; flex-wrap:wrap; gap:1.6mm;
+               margin-bottom:2mm; font-size:10pt; }
+.cs2 .flight .fc { padding:1.2mm 2.4mm; font-size:7.5pt; font-weight:800; color:#fff;
+                     border-radius:1mm; letter-spacing:.08em; }
+.cs2 .fc.ac { background:#a83028; } .cs2 .fc.pc { background:#102840; }
+.cs2 .fc.rw { background:#fff; color:#102840; border:.5mm solid #102840; }
+.cs2 .fn { font-size:8.4pt; margin-left:2mm; flex:1 1 60mm; }
+.cs2 .steps { display:flex; gap:2mm; margin-bottom:2mm; }
+.cs2 .steps div { flex:1 1 0; background:#e0a840; padding:1.3mm 2mm; font-size:7.8pt; line-height:1.2; }
+.cs2 .steps span { display:inline-block; width:4mm; height:4mm; border-radius:50%;
+                   background:#102840; color:#e0a840; text-align:center; line-height:4mm;
+                   font-weight:800; margin-right:1mm; font-size:6.8pt; }
+.cs2 .surf { border:.4mm solid #1b5e9e; padding:1.4mm 2mm; margin-bottom:2mm; }
+.cs2 .tabs span { display:inline-block; padding:.2mm 1.2mm; margin-left:.6mm; font-size:6.6pt;
+                  border:.3mm solid #bbb; color:#999; border-radius:.6mm; }
+.cs2 .tabs span.on { background:#1b5e9e; border-color:#1b5e9e; color:#fff; font-weight:800; }
+.cs2 table.ck { width:100%; border-collapse:collapse; table-layout:fixed; }
+.cs2 .ck th { text-align:left; font-size:6.8pt; color:#fff; background:#102840;
+              padding:.9mm 1.6mm; }
+.cs2 .ck td { padding:.7mm 1.8mm; border-bottom:.3pt solid #bbb; vertical-align:middle; }
+.cs2 .ck tr:nth-child(even) td { background:#f2efe6; }
+.cs2 .ck td.n { width:4mm; font-weight:800; color:#102840; font-size:9pt; }
+.cs2 .ck td.k { width:28mm; font-weight:800; font-size:8.8pt; }
+.cs2 .ck td.m { width:62mm; }
+.cs2 .w { display:inline-block; font-size:5.6pt; font-weight:700; padding:0 1mm;
+          border-radius:.6mm; margin:.3mm .6mm 0 0; color:#fff; letter-spacing:.04em; }
+.cs2 .w.a { background:#a83028; } .cs2 .w.p { background:#102840; }
+.cs2 .ill { float:right; width:29mm; height:auto; margin-left:2mm; }
+.cs2 .ill.wind { width:26mm; margin-top:-.6mm; margin-bottom:-.6mm; }
+.cs2 .span { display:flex; align-items:center; gap:1mm; margin-bottom:.6mm; }
+.cs2 .span .sp { display:inline-block; height:1.2mm; background:#777; border-radius:.6mm; }
+.cs2 .span b { margin-right:1.4mm; font-size:7pt; }
+.cs2 .chain { display:flex; gap:1mm; align-items:center; margin-bottom:.6mm; font-size:6.8pt; }
+.cs2 .chain span { border:.3mm solid #999; padding:.2mm 1.2mm; border-radius:.6mm; }
+.cs2 .chain span b { color:#a83028; }
+.cs2 .chain i { font-style:normal; }
+.cs2 .bar { display:flex; font-size:6.6pt; margin-bottom:.6mm; }
+.cs2 .bar span { padding:.4mm 1.4mm; color:#fff; }
+.cs2 .bar .a { background:#555; flex:3 1 0; } .cs2 .bar .p { background:#999; flex:2 1 0; }
+.cs2 .ft { margin-top:2mm; background:#102840; color:#fff; padding:1.6mm 3mm;
+           font-size:7.3pt; line-height:1.2; display:flex; gap:4mm; }
+.cs2 .ft b { color:#e0a840; }
+.cs2 .ft .fh { color:#e0a840; font-weight:800; letter-spacing:.14em; font-size:7.4pt;
+               padding-bottom:.6mm; }
+.cs2 .ft table { border-collapse:collapse; }
+.cs2 .ft td { padding:.15mm 1.4mm .15mm 0; vertical-align:top; white-space:nowrap; }
+.cs2 .ft .gl { width:100%; } .cs2 .ft .gl td { width:33%; }
+.cs2 .ft .gr { width:32%; border-left:.4mm solid #e0a840; font-weight:700; }
+.cs2 .ft .gr td { padding-left:2.6mm; }
+.cs2 .lad { margin-top:.5mm; font-size:6.9pt; border-collapse:collapse; width:100%; }
+.cs2 .ck .lad td { padding:.15mm 1.2mm .15mm 0; border:0; background:none !important; width:50%; white-space:nowrap; }
+.cs2 .lad span { display:block; line-height:1.15; margin-bottom:.3mm; white-space:nowrap; }
+.cs2 .ck .lad td.lk { white-space:normal; color:#555; font-size:6.3pt; }
+.cs2 .lad b { display:inline-block; width:3.6mm; height:3.6mm; line-height:3.6mm; text-align:center;
+              background:#102840; color:#fff; border-radius:.6mm; margin-right:1mm; font-size:7pt; }
+.cs2 .cards { display:flex; gap:2.5mm; margin-bottom:2mm; align-items:flex-start; }
+.cs2 .mc { flex:1 1 0; border:.6mm solid #102840; border-radius:1mm; overflow:hidden;
+           background:#f4f0e4; }
+.cs2 .mh { color:#fff; font-weight:800; font-size:7.8pt; letter-spacing:.1em; padding:.8mm 2mm; }
+.cs2 .mh.ac { background:#a83028; } .cs2 .mh.pc { background:#102840; }
+.cs2 .mh i { font-style:normal; font-weight:400; letter-spacing:0; opacity:.8; margin-left:1.5mm; font-size:7pt; }
+.cs2 .mc table { width:100%; border-collapse:collapse; font-size:8.2pt; line-height:1.2; }
+.cs2 .mc td { padding:.5mm 2mm; border-bottom:.2pt solid #d6d0bd; }
+.cs2 .mc tr:nth-child(odd) td { background:#e7e2d2; }
+.cs2 .mc td.l { color:#222; } .cs2 .mc td.v { text-align:right; font-weight:800; }
+.cs2 .mc td.c { width:9mm; text-align:right; padding-left:0; }
+.cs2 .mc td.c b { display:inline-block; min-width:3.2mm; height:3.1mm; line-height:3.1mm;
+                  text-align:center; font-size:6.4pt; border-radius:50%; background:#102840;
+                  color:#fff; margin-left:.5mm; }
+.cs2 .sfn { font-size:7pt; padding:.7mm 2mm; color:#1b5e9e; border-top:.3mm solid #1b5e9e; }
+.cs2 .mt { background:#a83028; color:#fff; font-size:6.6pt; padding:.7mm 2mm; }
+.cs2 .mt span { font-weight:800; margin-right:1.8mm; letter-spacing:.03em; }
+.cs2 .mt em { font-style:normal; opacity:.85; margin-right:1.8mm; }
+</style><body><div class='cs2'>
+<div class='hd'><div class='medal' style="background-image:url('art/BACK.png')"></div><div><h1>AVIATION CTF 2026 &middot; CREW CHEATSHEET</h1>
+<div class='sub'>32 aircraft must land. Each runway takes one. Only one arrangement lands them all.</div></div></div>
+
+<div class='flight'>
+<div class='fc ac'>AIRCRAFT</div><b>+</b><div class='fc pc'>CAPTAIN</div><b>+</b>
+<div class='fc pc'>FIRST OFFICER</div><b>&rarr;</b><div class='fc rw'>RUNWAY</div>
+<div class='fn'>A flight = 1 aircraft, its crew, 1 runway. <b>Single pilot</b> aircraft:
+captain only, no first officer.</div></div>
+
+<div class='steps'>
+<div><span>1</span><b>Crew up.</b> Every pilot on board must hold the aircraft's type rating.</div>
+<div><span>2</span><b>Find a runway</b> where you can land safely: check its numbers and its
+weather (METAR). The runway holder runs the 12 checks; all pass &rarr; <b>CLEARED TO LAND</b>.</div>
+<div><span>3</span><b>Be ready to move.</b> Your runway may be the only one another aircraft
+can use. Talk to each other.</div></div>
+
+
+
+<div class='cards'><div class='mc'><div class='mh ac'>AIRCRAFT CARD <i>example &middot; badge = check number</i></div><table><tr><td class='l'>Code letter</td><td class='v'>C</td><td class='c'><b>1</b></td></tr><tr><td class='l'>RFFS cat.</td><td class='v'>6</td><td class='c'><b>2</b></td></tr><tr><td class='l'>Approach cat.</td><td class='v'>C</td><td class='c'><b>3</b></td></tr><tr><td class='l'>Landing dist D/W/C</td><td class='v'>1370 / 1580 / 1920</td><td class='c'><b>8</b></td></tr><tr><td class='l'>Crosswind D/W/C</td><td class='v'>33 / 25 / 21 kt</td><td class='c'><b>6</b></td></tr><tr><td class='l'>Max tailwind</td><td class='v'>10 kt</td><td class='c'><b>7</b></td></tr><tr><td class='l'>Type rating</td><td class='v'>E-JET</td><td class='c'><b>9</b></td></tr><tr><td class='l'>CAP</td><td class='v'>3 &middot; CAT II</td><td class='c'><b>5</b></td></tr></table><div class='sfn'><b>D / W / C</b> = DRY / WET / CONTAM: read the runway's surface column (WET: 1580 m, 25 kt).</div><div class='mt'><span>NO ALTERNATE</span><span>SINGLE PILOT</span><span>STEEP APPROACH APPROVED</span></div></div><div class='mc'><div class='mh pc'>CAPTAIN / F/O CARD <i>example</i></div><table><tr><td class='l'>Hours on type</td><td class='v'>1,240</td><td class='c'><b>12</b></td></tr><tr><td class='l'>Type ratings</td><td class='v'>ATR72 &middot; DHC8</td><td class='c'><b>9</b></td></tr><tr><td class='l'>CAP</td><td class='v'>3 &middot; CAT II</td><td class='c'><b>5</b></td></tr><tr><td class='l'>Approvals</td><td class='v'>steep</td><td class='c'><b>4</b><b>10</b></td></tr><tr><td class='l'>Aerodrome</td><td class='v'>KOTT</td><td class='c'><b>11</b></td></tr></table><div class='sfn'><b>Approvals</b>: <b>steep</b> = may fly steep approaches &middot; <b>single-pilot</b> = may fly a single-pilot aircraft alone. <b>Aerodrome</b> = aerodromes this pilot is briefed on.</div><div class='mt'><span>LOW EXP</span><em>under 100 h on type</em><span>SINGLE-PILOT PRIVILEGES</span></div></div></div>
+
+<table class='ck'><tr><th style='width:7mm'></th><th style='width:29mm'>Check</th><th style='width:70mm'>What it is</th><th>Passes when</th></tr>
+<tr><td class='n'>1</td><td class='k'>Code letter<div><span class='w a'>aircraft</span></div></td><td class='m'>Size class, set by wingspan.</td><td class='r'><div class='span'><span class='sp' style='width:3.0mm'></span><b>A</b><span class='sp' style='width:4.6mm'></span><b>B</b><span class='sp' style='width:6.2mm'></span><b>C</b><span class='sp' style='width:7.8mm'></span><b>D</b><span class='sp' style='width:9.4mm'></span><b>E</b><span class='sp' style='width:11.0mm'></span><b>F</b></div>Aircraft letter must be inside the runway's range.</td></tr><tr><td class='n'>2</td><td class='k'>RFFS<div><span class='w a'>aircraft</span></div></td><td class='m'>Fire and rescue cover. A longer (or very wide) aircraft needs more.</td><td class='r'>Aircraft number &le; runway number.</td></tr><tr><td class='n'>3</td><td class='k'>Approach category<div><span class='w a'>aircraft</span></div></td><td class='m'>Speed class: A slow &rarr; D fast.</td><td class='r'>Aircraft letter &le; runway's max.</td></tr><tr><td class='n'>4</td><td class='k'>Steep approach<div><span class='w a'>aircraft</span><span class='w p'>pilots</span></div></td><td class='m'>Some runways need a steeper descent than normal.</td><td class='r'><svg viewBox="0 0 130 44" class="ill"><line x1="2" y1="38" x2="128" y2="38"
+stroke="#999" stroke-width="1"/><rect x="84" y="36" width="44" height="4" fill="#333"/>
+<line x1="10" y1="32" x2="86" y2="37" stroke="#1b5e9e" stroke-width="1.6" stroke-dasharray="3 2"/>
+<line x1="40" y1="6" x2="86" y2="37" stroke="#b3202b" stroke-width="2"/>
+<text x="2" y="27" font-size="8.5" fill="#1b5e9e">normal</text>
+<text x="46" y="10" font-size="8.5" fill="#b3202b" font-weight="bold">steep</text></svg>If required: aircraft approved <b>and</b> every pilot shows <b>steep</b>.</td></tr><tr><td class='n'>5</td><td class='k'>CAP<div><span class='w a'>aircraft</span><span class='w p'>pilots</span></div></td><td class='m'><b>Approach capability</b>: how bad the weather may be.<table class='lad'><tr><td><b>0</b> visual &middot; 1,500 ft &middot; 5 km</td><td><b>3</b> CAT II &middot; 100 ft &middot; 300 m</td></tr><tr><td><b>1</b> non-precision &middot; 400 ft &middot; 1,500 m</td><td><b>4</b> CAT IIIB &middot; fog &middot; 75 m</td></tr><tr><td><b>2</b> CAT I &middot; 200 ft &middot; 550 m</td><td class='lk'>ft: lowest cloud &middot; m: visibility &middot; 4: autoland</td></tr></table></td><td class='r'><div class='chain'><span>aircraft 3</span><span>captain <b>2</b></span><span>F/O 3</span><span>runway 3</span><i>&rarr; flight = <b>2</b></i></div>The <b>lowest</b> of the four must reach the runway's <b>required CAP</b>. <b>NO ALTERNATE</b> aircraft need one more.</td></tr><tr><td class='n'>6</td><td class='k'>Crosswind<div><span class='w a'>aircraft</span></div></td><td class='m'>The part of the wind blowing <b>perpendicular</b> to the runway (straight across it).</td><td class='r'><svg viewBox="0 0 132 96" class="ill wind"><rect x="96" y="4" width="18"
+height="88" fill="#444"/><line x1="105" y1="8" x2="105" y2="88" stroke="#fff" stroke-width="1"
+stroke-dasharray="4 3"/><polygon points="105,30 99,44 111,44" fill="#e8b93b"/>
+<text x="126" y="90" font-size="10" fill="#333"
+transform="rotate(-90 126 90)">landing &#8594;</text>
+<line x1="10" y1="78" x2="60" y2="78" stroke="#b3202b" stroke-width="2.4"/>
+<polygon points="68,78 58,73 58,83" fill="#b3202b"/>
+<line x1="68" y1="78" x2="68" y2="34" stroke="#c77700" stroke-width="2.4"/>
+<polygon points="68,26 63,36 73,36" fill="#c77700"/>
+<line x1="10" y1="78" x2="62" y2="32" stroke="#1f7a4d" stroke-width="2.8"/>
+<polygon points="68,26 55,31 63,39" fill="#1f7a4d"/>
+<text x="12" y="50" font-size="10.5" fill="#1f7a4d" font-weight="bold">wind</text>
+<text x="8" y="93" font-size="10" fill="#b3202b" font-weight="bold">crosswind</text>
+<text x="82" y="74" font-size="10" fill="#c77700" font-weight="bold"
+transform="rotate(-90 82 74)">tailwind</text></svg>Aircraft limit (column for the surface) &ge; runway crosswind.</td></tr><tr><td class='n'>7</td><td class='k'>Tailwind<div><span class='w a'>aircraft</span></div></td><td class='m'>The part of the wind blowing <b>along</b> the runway, from behind the landing aircraft.</td><td class='r'>Aircraft max tailwind &ge; runway tailwind.</td></tr><tr><td class='n'>8</td><td class='k'>Landing distance<div><span class='w a'>aircraft</span></div></td><td class='m'>Runway needed to stop. The runway has <b>LDA</b> metres.</td><td class='r'><div class='bar'><span class='a'>distance needed by aircraft</span><span class='p'>+ metres the runway adds</span></div>must be &le; LDA. The runway adds metres for <b>tailwind</b> and for <b>hot &amp; high</b> (thin air, longer landing).</td></tr><tr><td class='n'>9</td><td class='k'>Type rating<div><span class='w p'>pilots</span></div></td><td class='m'>The pilot's licence for an aircraft family.</td><td class='r'>Every pilot lists the aircraft's rating word exactly (A320 &ne; A321).</td></tr><tr><td class='n'>10</td><td class='k'>Crew pairing<div><span class='w p'>pilots</span></div></td><td class='m'>Who may fly together.</td><td class='r'><b>2 pilots:</b> not both LOW EXP. <b>Single-pilot aircraft:</b> captain only, with <b>single-pilot</b> privileges, not LOW EXP.</td></tr><tr><td class='n'>11</td><td class='k'>Aerodrome competence<div><span class='w p'>pilots</span></div></td><td class='m'>Some aerodromes need a briefing first.</td><td class='r'>Category <b>A</b>: anyone. Category <b>B</b>: every pilot lists that aerodrome's code (e.g. KSHK).</td></tr><tr><td class='n'>12</td><td class='k'>Low experience<div><span class='w p'>pilots</span></div></td><td class='m'><b>LOW EXP</b> = under 100 hours on this type.</td><td class='r'>Not allowed where the runway requires CAP 3 or more.</td></tr></table>
+
+<div class='ft'><table class='gl'><tr><td colspan=3 class='fh'>WORDS ON THE RUNWAYS</td></tr><tr><td><b>LDA</b> usable runway length (m)</td><td><b>kt</b> knots: wind speed</td><td><b>METAR</b> the weather report</td></tr><tr><td><b>Runway CAP</b> the runway's equipment</td><td><b>Required CAP</b> for today's weather</td><td><b>NO ALTERNATE</b> needs +1 CAP</td></tr><tr><td><b>Hot &amp; high</b> thin air, longer landing</td><td><b>RFFS</b> fire &amp; rescue service</td><td><b>F/O</b> first officer (co-pilot)</td></tr><tr><td><b>DRY</b> nothing on the runway</td><td><b>WET</b> water on the runway (rain, drizzle, fog)</td><td><b>CONTAM</b> snow, slush or ice on the runway</td></tr></table></div>
+</div></body>

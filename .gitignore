@@ -1,0 +1,14 @@
+# generated print output: the card PDFs with art are >100 MB, over GitHub's file limit,
+# and game.json, the game players.py sized for the head count.
+# Rebuild them with ./run.sh (or python3 src/makepdf.py).
+root/build/pdf/
+root/build/game.json
+__pycache__/
+*.pyc
+
+# clerk app state and deck backups made by run.sh --regenerate
+root/build/registrar_state.json
+root/build/deck.*.json
+
+# game packages built by src/export.py (GitHub: Actions > Export game package)
+root/dist/
