@@ -13,7 +13,7 @@ unique by exhaustive search, and no single card can see it.
 | Flights | 32: 24 two-pilot, 8 single-pilot |
 | Cards (63 × 88 mm) | 32 aircraft, 32 captains, 24 first officers |
 | Runway stations | 32 runways at 13 aerodromes, one A4 sheet each |
-| Time | 80 minutes: 10 of briefing, 70 on the floor |
+| Time | 80 minutes: 10 of briefing, 60 on the floor, 10 of debrief |
 
 ## Download
 
@@ -35,17 +35,15 @@ cd root
 Needs Python 3 with `ortools`, `pyyaml` and `weasyprint`. On Windows, `run.bat` runs
 `run.sh` through Git Bash. The build ends with print checks: do not print if they fail.
 
-**Any head count from 12.** A smaller game keeps a group of flights from the answer key,
-and it still has exactly one solution: a second one, added to the flights left out, would
-be a second solution for the full game. A flight is 4 people, 3 if single-pilot (30 players
-is 8 flights, 60 is 16); one or two people left over are spares. Smaller games solve faster,
-and the slides and runbook are written for 120, so adjust their numbers.
+**12 to 120 players.** `run.sh` asks how many people are playing and builds a smaller game
+from the full one, still with exactly one solution. Smaller groups solve it faster. The
+slides and runbook are written for 120 players: adjust their numbers for a smaller room.
 
 ## Print
 
 | File | How |
 |---|---|
-| `cards_front.pdf` + `cards_back.pdf` | 300 gsm, front and back, cut to 63 × 88 mm on the crop marks. Print a spare set: a missing player is replaced with the identical card, never a different one |
+| `cards_duplex.pdf` | Double-sided on 300 gsm card, then cut to 63 × 88 mm on the crop marks. Print a spare set: a missing player is replaced with the identical card, never a different one |
 | `stations.pdf` | One A4 per runway table |
 | `cheatsheet_simple.pdf` | One A4 per player |
 | `answer_key.pdf` | Facilitators only |

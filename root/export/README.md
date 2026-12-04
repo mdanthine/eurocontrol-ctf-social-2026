@@ -4,7 +4,7 @@ A live, in-person constraint puzzle for 12 to 120 people, made for the
 **2026 EUROCONTROL Cyber CTF**: up to 32 aircraft must each
 land on one runway with a legal crew. Every player holds one piece: an aircraft, a
 captain, a first officer or a runway. There is exactly one solution, proven unique by
-exhaustive search. The full room takes 80 minutes: 10 of briefing, 70 on the floor.
+exhaustive search. The full room takes 80 minutes: 10 of briefing, 60 on the floor, 10 of debrief.
 
 ```
 play/     the full 120-player game, ready to print
@@ -19,7 +19,7 @@ set in two minutes (next section).
 | File | What it is | Print |
 |---|---|---|
 | `briefing_slides.pptx` | 10-minute briefing, with speaker notes. Slide 2 is animated (PowerPoint) | project it |
-| `cards_front.pdf` + `cards_back.pdf` | 88 cards: 32 aircraft, 32 captains, 24 first officers | 10 + 10 A4 sheets, 300 gsm, front and back. Cut to 63 × 88 mm along the crop marks |
+| `cards_duplex.pdf` | 88 cards: 32 aircraft, 32 captains, 24 first officers | 20 A4 pages, double-sided on 300 gsm card. Cut to 63 × 88 mm along the crop marks |
 | `stations.pdf` | One page per runway: its details above its 12-item checklist | 32 A4 pages, one per runway table |
 | `cheatsheet_simple.pdf` | Every check in plain words | one A4 per player |
 | `answer_key.pdf` | The solution, by badge number and runway | **facilitators only** |
@@ -48,21 +48,16 @@ cd source
 Git Bash. On macOS, install the three packages with pip (WeasyPrint also needs Pango,
 e.g. `brew install pango`) and run `./run.sh`.
 
-**How the sizing works.** The 120-player game is cut down to the head count by keeping a
-group of flights from the answer key. That smaller game still has exactly one solution:
-the 12 checks look at one flight at a time, so a second solution for it, added to the
-flights left out, would be a second solution for the full game, which is proven unique.
-`players.py` keeps the flights around the most contested runways and re-proves
-uniqueness anyway. A flight is 4 people (3 if the aircraft is single-pilot): 30 players
-is 8 flights, 60 is 16. A head count that does not divide leaves one or two spares, who
-make good understudies. The smallest game is 12 players.
+**12 to 120 players.** `run.sh` builds a smaller game from the full one, still with exactly
+one solution. If the head count does not divide evenly, one or two people are left over:
+use them as understudies.
 
 Every document is built for the game's size: cards, one station page per runway, the
 cheatsheet and the answer key. Two things are not:
 
 - **Smaller games are easier.** Each aircraft has fewer runways to try, and the
   "ask whoever is blocking you to move" chains that make the full room hard mostly
-  disappear. Plan about 20-30 minutes on the floor for 30 players.
+  disappear. Plan about 20-30 minutes on the floor for 30 players, against 60 for 120.
 - **The briefing slides and the runbook are written for 120.** Change the numbers on
   slide 2, the final slide and the runbook's hint thresholds for a smaller room.
 

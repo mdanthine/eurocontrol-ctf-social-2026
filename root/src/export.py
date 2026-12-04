@@ -12,7 +12,7 @@ Writes dist/trans-american-209-<N>-players.zip (or dist/trans-american-209-sourc
       README.md     from export/README.md
       LICENSE       CC BY 4.0 legal text
       NOTICE        (c) 2026 EUROCONTROL, attribution
-      play/         briefing slides, runbook (PDF), and unless --source-only the cards,
+      play/         briefing slides, runbook (PDF), and unless --source-only the cards (duplex),
                     stations, cheatsheet and answer key for the head count
       source/       run.sh and the pipeline, data, deck.json, card art (JPEG)
 
@@ -32,7 +32,7 @@ NAME = "trans-american-209"
 # validation app (registrar.py), the art-generation helpers and this script.
 SCRIPTS = ["model", "generate", "players", "render", "makepdf", "assertions", "metarcheck",
            "make_pilots", "tighten", "sanity", "polish", "names", "cardnums", "artprompts"]
-PRINT = ["cards_front", "cards_back", "stations", "cheatsheet_simple", "answer_key"]
+PRINT = ["cards_duplex", "stations", "cheatsheet_simple", "answer_key"]
 
 RUNBOOK_CSS = """
 @page { size: A4; margin: 16mm 15mm; }
@@ -126,7 +126,7 @@ This package has no printable cards yet: build them for the number of people who
 |---|---|---|
 | `play/briefing_slides.pptx` | 10-minute briefing, with speaker notes. Slide 2 is animated (PowerPoint) | project it |
 | `play/runbook.pdf` | Room setup, timeline, the pre-written hints, what to coach, debrief | facilitators |
-| `cards_front.pdf` + `cards_back.pdf` | The cards: aircraft, captains, first officers | A4 sheets, 9 cards each (10 + 10 for 120 players), 300 gsm, front and back. Cut to 63 × 88 mm along the crop marks |
+| `cards_duplex.pdf` | The cards: aircraft, captains, first officers | Double-sided on 300 gsm card (20 A4 pages for 120 players). Cut to 63 × 88 mm along the crop marks |
 | `stations.pdf` | One page per runway: its details above its 12-item checklist | one A4 per runway table |
 | `cheatsheet_simple.pdf` | Every check in plain words | one A4 per player |
 | `answer_key.pdf` | The solution, by badge number and runway | **facilitators only** |

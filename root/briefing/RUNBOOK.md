@@ -7,7 +7,7 @@ full game (120 players); for a smaller room, scale the timeline thresholds and p
 
 | Item | Detail |
 |---|---|
-| Print | PDFs from `build/pdf/` (built by `./run.sh`): `cards_front.pdf` + `cards_back.pdf` on 300 gsm, `stations.pdf` (one A4 per runway), `cheatsheet_simple.pdf` (one per player) |
+| Print | PDFs from `build/pdf/` (built by `./run.sh`): `cards_duplex.pdf` double-sided on 300 gsm, `stations.pdf` (one A4 per runway), `cheatsheet_simple.pdf` (one per player) |
 | Art | Already done: 88 images in `build/print/art/`. They are square and cropped to the card window |
 | Answer key | `answer_key.pdf`. **Facilitators only** |
 | Final validation | At the end, check the flight at each runway against page 1 of `answer_key.pdf` (badge numbers and runway) |

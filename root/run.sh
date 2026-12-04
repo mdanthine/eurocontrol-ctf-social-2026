@@ -85,7 +85,7 @@ fi
 
 echo
 echo "Done: a game for $players players. Files to print are in build/pdf/ :"
-echo "   cards_front.pdf + cards_back.pdf   A4 sheets, 9 cards each (or cards_duplex.pdf)"
+echo "   cards_duplex.pdf                   double-sided on 300 gsm, 9 cards per sheet"
 echo "   stations.pdf                       one page per runway (sign + checklist)"
 echo "   cheatsheet_simple.pdf              1 page, one copy per player"
 echo "   answer_key.pdf                     facilitators only"
